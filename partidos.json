@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-11-29T02:46:18.049Z",
+  "generado": "2026-11-29T14:46:52.532Z",
   "partidos": [
     {
       "id": "fd-555101",
@@ -27,7 +27,7 @@
       "torneo": "Eredivisie",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-11-29T11:15:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "ADO Den Haag",
       "vis": "FC Utrecht",
       "cuotas": {
@@ -44,6 +44,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "3-4"
       }
     },
     {
@@ -52,7 +55,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-11-29T11:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Udinese Calcio",
       "vis": "ACF Fiorentina",
       "cuotas": {
@@ -69,6 +72,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-0"
       }
     },
     {
@@ -77,7 +83,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 12",
       "inicioUTC": "2026-11-29T12:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Everton FC",
       "vis": "Liverpool FC",
       "cuotas": {
@@ -94,6 +100,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -102,7 +111,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 18",
       "inicioUTC": "2026-11-29T12:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Swansea City AFC",
       "vis": "Cardiff City FC",
       "cuotas": {
@@ -119,6 +128,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "3-0"
       }
     },
     {
@@ -127,7 +139,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-11-29T13:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Valencia CF",
       "vis": "CA Osasuna",
       "cuotas": {
@@ -143,13 +155,16 @@
         "estadio": "Mestalla",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 6,
-        "temp_c": 10
+        "viento_kmh": 4,
+        "temp_c": 17
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -158,7 +173,7 @@
       "torneo": "Eredivisie",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-11-29T13:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Feyenoord Rotterdam",
       "vis": "AFC Ajax",
       "cuotas": {
@@ -175,6 +190,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -183,7 +201,7 @@
       "torneo": "Eredivisie",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-11-29T13:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Fortuna Sittard",
       "vis": "SC Heerenveen",
       "cuotas": {
@@ -200,31 +218,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
-      }
-    },
-    {
-      "id": "fd-559619",
-      "dep": "Fútbol",
-      "torneo": "Ligue 1",
-      "ronda": "Jornada 12",
-      "inicioUTC": "2026-11-29T14:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "AJ Auxerre",
-      "vis": "Olympique de Marseille",
-      "cuotas": {
-        "loc": 3.56,
-        "vis": 1.95,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-11-29T02:46:17.555Z",
-        "masDe25": 1.61,
-        "menosDe25": 2.26,
-        "empate": 3.75
       },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
+      "marcador": {
+        "txt": "1-0"
       }
     },
     {
@@ -233,7 +229,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-11-29T14:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "US Sassuolo Calcio",
       "vis": "SSC Napoli",
       "cuotas": {
@@ -250,6 +246,62 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-0"
+      }
+    },
+    {
+      "id": "fd-559619",
+      "dep": "Fútbol",
+      "torneo": "Ligue 1",
+      "ronda": "Jornada 12",
+      "inicioUTC": "2026-11-29T14:00:00Z",
+      "estado": "EN_JUEGO",
+      "loc": "AJ Auxerre",
+      "vis": "Olympique de Marseille",
+      "cuotas": {
+        "loc": 3.56,
+        "vis": 1.95,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-11-29T02:46:17.555Z",
+        "masDe25": 1.61,
+        "menosDe25": 2.26,
+        "empate": 3.75
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      },
+      "marcador": {
+        "txt": "0-1"
+      }
+    },
+    {
+      "id": "fd-560659",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 12",
+      "inicioUTC": "2026-11-29T14:05:00Z",
+      "estado": "EN_JUEGO",
+      "loc": "Brighton & Hove Albion FC",
+      "vis": "Newcastle United FC",
+      "clima": {
+        "estadio": "Falmer Stadium",
+        "techo": false,
+        "lluvia_mm": 0,
+        "viento_kmh": 10,
+        "temp_c": 10
+      },
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      },
+      "marcador": {
+        "txt": "0-1"
       }
     },
     {
@@ -258,7 +310,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 12",
       "inicioUTC": "2026-11-29T14:05:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Crystal Palace FC",
       "vis": "Hull City AFC",
       "cuotas": {
@@ -275,28 +327,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
-      }
-    },
-    {
-      "id": "fd-560659",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 12",
-      "inicioUTC": "2026-11-29T14:05:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Brighton & Hove Albion FC",
-      "vis": "Newcastle United FC",
-      "clima": {
-        "estadio": "Falmer Stadium",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 9,
-        "temp_c": 11
       },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
+      "marcador": {
+        "txt": "0-0"
       }
     },
     {
@@ -305,7 +338,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 12",
       "inicioUTC": "2026-11-29T14:05:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Sunderland AFC",
       "vis": "Tottenham Hotspur FC",
       "cuotas": {
@@ -322,6 +355,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-1"
       }
     },
     {
@@ -330,7 +366,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 12",
       "inicioUTC": "2026-11-29T14:05:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Fulham FC",
       "vis": "AFC Bournemouth",
       "cuotas": {
@@ -347,6 +383,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -355,7 +394,7 @@
       "torneo": "Bundesliga",
       "ronda": "Jornada 11",
       "inicioUTC": "2026-11-29T14:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "SC Freiburg",
       "vis": "RB Leipzig",
       "cuotas": {
@@ -372,6 +411,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-0"
       }
     },
     {
@@ -478,8 +520,8 @@
         "estadio": "Emirates Stadium",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 7,
-        "temp_c": 11
+        "viento_kmh": 12,
+        "temp_c": 10
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -510,7 +552,7 @@
         "techo": false,
         "lluvia_mm": 0,
         "viento_kmh": 13,
-        "temp_c": 7
+        "temp_c": 14
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -540,8 +582,8 @@
         "estadio": "Balaídos",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 7,
-        "temp_c": 14
+        "viento_kmh": 11,
+        "temp_c": 15
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -586,26 +628,10 @@
       "clima": {
         "estadio": "Signal Iduna Park",
         "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 9,
-        "temp_c": 2
+        "lluvia_mm": 0.1,
+        "viento_kmh": 14,
+        "temp_c": 3
       },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-558822",
-      "dep": "Fútbol",
-      "torneo": "Eredivisie",
-      "ronda": "Jornada 14",
-      "inicioUTC": "2026-11-29T19:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "NEC",
-      "vis": "FC Twente '65",
-      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -630,6 +656,22 @@
         "menosDe25": 1.94,
         "empate": 3.36
       },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-558822",
+      "dep": "Fútbol",
+      "torneo": "Eredivisie",
+      "ronda": "Jornada 14",
+      "inicioUTC": "2026-11-29T19:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "NEC",
+      "vis": "FC Twente '65",
       "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -684,8 +726,8 @@
         "estadio": "Groupama Stadium",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 1,
-        "temp_c": -2
+        "viento_kmh": 3,
+        "temp_c": 8
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -740,8 +782,8 @@
         "estadio": "Reale Arena",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 10,
-        "temp_c": 11
+        "viento_kmh": 7,
+        "temp_c": 13
       },
       "lesiones": {
         "cobertura": "sin confirmar",
