@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-11-30T03:09:41.720Z",
+  "generado": "2026-11-30T17:50:31.122Z",
   "partidos": [
     {
       "id": "fd-558516",
@@ -8,7 +8,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-11-30T17:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "US Lecce",
       "vis": "Atalanta BC",
       "clima": null,
@@ -16,6 +16,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-2"
       }
     },
     {
