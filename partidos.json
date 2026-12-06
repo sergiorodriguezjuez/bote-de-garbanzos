@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-06T14:54:21.438Z",
+  "generado": "2026-12-06T22:10:55.106Z",
   "partidos": [
     {
       "id": "fd-558810",
@@ -117,7 +117,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-06T13:00:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "CA Osasuna",
       "vis": "Elche CF",
       "cuotas": {
@@ -145,7 +145,7 @@
       "torneo": "Eredivisie",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-06T13:30:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "AFC Ajax",
       "vis": "FC Utrecht",
       "cuotas": {
@@ -164,7 +164,7 @@
         "vis": []
       },
       "marcador": {
-        "txt": "2-0"
+        "txt": "4-0"
       }
     },
     {
@@ -173,7 +173,7 @@
       "torneo": "Eredivisie",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-06T13:30:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "Go Ahead Eagles",
       "vis": "FC Twente '65",
       "clima": null,
@@ -183,7 +183,7 @@
         "vis": []
       },
       "marcador": {
-        "txt": "1-0"
+        "txt": "3-2"
       }
     },
     {
@@ -192,7 +192,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-06T14:00:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "Newcastle United FC",
       "vis": "Sunderland AFC",
       "cuotas": {
@@ -208,7 +208,7 @@
         "estadio": "St James' Park",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 5,
+        "viento_kmh": 8,
         "temp_c": 8
       },
       "lesiones": {
@@ -217,7 +217,7 @@
         "vis": []
       },
       "marcador": {
-        "txt": "0-0"
+        "txt": "0-1"
       }
     },
     {
@@ -226,7 +226,7 @@
       "torneo": "Ligue 1",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-12-06T14:00:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "ES Troyes AC",
       "vis": "Olympique Lyonnais",
       "cuotas": {
@@ -245,7 +245,7 @@
         "vis": []
       },
       "marcador": {
-        "txt": "0-1"
+        "txt": "1-2"
       }
     },
     {
@@ -254,7 +254,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-06T14:00:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "SS Lazio",
       "vis": "Atalanta BC",
       "cuotas": {
@@ -271,7 +271,7 @@
         "techo": false,
         "lluvia_mm": 0,
         "viento_kmh": 4,
-        "temp_c": 13
+        "temp_c": 4
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -279,7 +279,7 @@
         "vis": []
       },
       "marcador": {
-        "txt": "1-2"
+        "txt": "2-2"
       }
     },
     {
@@ -288,7 +288,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-06T14:00:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "Everton FC",
       "vis": "Fulham FC",
       "cuotas": {
@@ -307,7 +307,7 @@
         "vis": []
       },
       "marcador": {
-        "txt": "1-1"
+        "txt": "2-2"
       }
     },
     {
@@ -316,7 +316,7 @@
       "torneo": "Bundesliga",
       "ronda": "Jornada 12",
       "inicioUTC": "2026-12-06T14:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "FC Schalke 04",
       "vis": "Borussia Dortmund",
       "cuotas": {
@@ -331,6 +331,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-1"
       }
     },
     {
@@ -339,7 +342,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-06T15:15:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Athletic Club",
       "vis": "Real Madrid CF",
       "cuotas": {
@@ -355,13 +358,16 @@
         "estadio": "San Mamés",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 9,
-        "temp_c": 13
+        "viento_kmh": 5,
+        "temp_c": 8
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -370,7 +376,7 @@
       "torneo": "Primeira Liga",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-12-06T15:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Rio Ave FC",
       "vis": "Casa Pia AC",
       "cuotas": {
@@ -387,6 +393,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "2-2"
       }
     },
     {
@@ -395,7 +404,7 @@
       "torneo": "Primeira Liga",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-12-06T15:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "CF Estrela da Amadora",
       "vis": "Gil Vicente FC",
       "cuotas": {
@@ -412,6 +421,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-0"
       }
     },
     {
@@ -420,7 +432,7 @@
       "torneo": "Ligue 1",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-12-06T16:15:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Stade Rennais FC 1901",
       "vis": "Stade Brestois 29",
       "clima": null,
@@ -428,6 +440,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "4-3"
       }
     },
     {
@@ -436,7 +451,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-06T16:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Tottenham Hotspur FC",
       "vis": "Arsenal FC",
       "cuotas": {
@@ -452,13 +467,16 @@
         "estadio": "Tottenham Hotspur Stadium",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 8,
+        "viento_kmh": 4,
         "temp_c": 9
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -467,7 +485,7 @@
       "torneo": "Bundesliga",
       "ronda": "Jornada 12",
       "inicioUTC": "2026-12-06T16:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "SV 07 Elversberg",
       "vis": "VfB Stuttgart",
       "cuotas": {
@@ -484,6 +502,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "5-2"
       }
     },
     {
@@ -492,7 +513,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-06T17:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Juventus FC",
       "vis": "Udinese Calcio",
       "cuotas": {
@@ -508,13 +529,16 @@
         "estadio": "Allianz Stadium (Turín)",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 4,
-        "temp_c": 9
+        "viento_kmh": 3,
+        "temp_c": 1
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "4-0"
       }
     },
     {
@@ -523,7 +547,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-06T17:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Getafe CF",
       "vis": "Valencia CF",
       "cuotas": {
@@ -540,6 +564,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-3"
       }
     },
     {
@@ -548,7 +575,7 @@
       "torneo": "Primeira Liga",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-12-06T18:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "GD Estoril Praia",
       "vis": "Vitória SC",
       "cuotas": {
@@ -565,6 +592,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-0"
       }
     },
     {
@@ -573,7 +603,7 @@
       "torneo": "Ligue 1",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-12-06T19:45:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Olympique de Marseille",
       "vis": "OGC Nice",
       "cuotas": {
@@ -589,13 +619,16 @@
         "estadio": "Stade Vélodrome",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 5,
-        "temp_c": 16
+        "viento_kmh": 8,
+        "temp_c": 9
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-0"
       }
     },
     {
@@ -604,7 +637,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-06T19:45:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "AC Milan",
       "vis": "Parma Calcio 1913",
       "cuotas": {
@@ -620,13 +653,16 @@
         "estadio": "San Siro",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 3,
-        "temp_c": 8
+        "viento_kmh": 2,
+        "temp_c": 1
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-0"
       }
     },
     {
@@ -635,7 +671,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-06T20:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Club Atlético de Madrid",
       "vis": "Real Betis Balompié",
       "cuotas": {
@@ -652,12 +688,15 @@
         "techo": false,
         "lluvia_mm": 0,
         "viento_kmh": 11,
-        "temp_c": 10
+        "temp_c": 6
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "5-6"
       }
     },
     {
@@ -666,7 +705,7 @@
       "torneo": "Primeira Liga",
       "ronda": "Jornada 13",
       "inicioUTC": "2026-12-06T20:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "FC Famalicão",
       "vis": "Académico de Viseu FC",
       "cuotas": {
@@ -683,6 +722,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-0"
       }
     },
     {
@@ -757,8 +799,8 @@
         "estadio": "Ramón Sánchez-Pizjuán",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 10,
-        "temp_c": 17
+        "viento_kmh": 7,
+        "temp_c": 10
       },
       "lesiones": {
         "cobertura": "sin confirmar",
