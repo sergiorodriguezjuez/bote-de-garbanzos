@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-07T03:40:33.028Z",
+  "generado": "2026-12-07T17:55:28.483Z",
   "partidos": [
     {
       "id": "fd-558506",
@@ -8,7 +8,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-07T17:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Venezia FC",
       "vis": "US Sassuolo Calcio",
       "cuotas": {
@@ -25,6 +25,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-1"
       }
     },
     {
@@ -74,8 +77,8 @@
         "estadio": "Ramón Sánchez-Pizjuán",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 11,
-        "temp_c": 9
+        "viento_kmh": 4,
+        "temp_c": 17
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -109,37 +112,6 @@
       }
     },
     {
-      "id": "fd-575413",
-      "dep": "Fútbol",
-      "torneo": "UEFA Champions League",
-      "ronda": "Jornada 6",
-      "inicioUTC": "2026-12-08T17:45:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Villarreal CF",
-      "vis": "Sabah FK",
-      "cuotas": {
-        "loc": 1.16,
-        "vis": 12.9,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-07T03:40:32.555Z",
-        "masDe25": 1.23,
-        "menosDe25": 4.22,
-        "empate": 8.35
-      },
-      "clima": {
-        "estadio": "Estadio de la Cerámica",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 4,
-        "temp_c": 12
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
       "id": "fd-575414",
       "dep": "Fútbol",
       "torneo": "UEFA Champions League",
@@ -165,74 +137,30 @@
       }
     },
     {
-      "id": "fd-561992",
+      "id": "fd-575413",
       "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 20",
-      "inicioUTC": "2026-12-08T19:45:00Z",
+      "torneo": "UEFA Champions League",
+      "ronda": "Jornada 6",
+      "inicioUTC": "2026-12-08T17:45:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Wrexham AFC",
-      "vis": "Charlton Athletic FC",
+      "loc": "Villarreal CF",
+      "vis": "Sabah FK",
       "cuotas": {
-        "loc": 1.71,
-        "vis": 4.67,
+        "loc": 1.16,
+        "vis": 12.9,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-07T03:40:32.791Z",
-        "masDe25": 1.96,
-        "menosDe25": 1.77,
-        "empate": 3.6
+        "actualizado": "2026-12-07T03:40:32.555Z",
+        "masDe25": 1.23,
+        "menosDe25": 4.22,
+        "empate": 8.35
       },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-561994",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 20",
-      "inicioUTC": "2026-12-08T19:45:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Swansea City AFC",
-      "vis": "Bolton Wanderers FC",
-      "cuotas": {
-        "loc": 1.66,
-        "vis": 4.44,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-07T03:40:32.791Z",
-        "masDe25": 1.61,
-        "menosDe25": 2.2,
-        "empate": 4
+      "clima": {
+        "estadio": "Estadio de la Cerámica",
+        "techo": false,
+        "lluvia_mm": 0,
+        "viento_kmh": 2,
+        "temp_c": 13
       },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-561990",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 20",
-      "inicioUTC": "2026-12-08T19:45:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Blackburn Rovers FC",
-      "vis": "Norwich City FC",
-      "cuotas": {
-        "loc": 3.23,
-        "vis": 2.07,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-07T03:40:32.792Z",
-        "masDe25": 1.68,
-        "menosDe25": 2.08,
-        "empate": 3.54
-      },
-      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -315,15 +243,198 @@
       }
     },
     {
-      "id": "fd-575421",
+      "id": "fd-561994",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 20",
+      "inicioUTC": "2026-12-08T19:45:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Swansea City AFC",
+      "vis": "Bolton Wanderers FC",
+      "cuotas": {
+        "loc": 1.66,
+        "vis": 4.44,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-07T03:40:32.791Z",
+        "masDe25": 1.61,
+        "menosDe25": 2.2,
+        "empate": 4
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-561990",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 20",
+      "inicioUTC": "2026-12-08T19:45:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Blackburn Rovers FC",
+      "vis": "Norwich City FC",
+      "cuotas": {
+        "loc": 3.23,
+        "vis": 2.07,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-07T03:40:32.792Z",
+        "masDe25": 1.68,
+        "menosDe25": 2.08,
+        "empate": 3.54
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-561992",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 20",
+      "inicioUTC": "2026-12-08T19:45:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Wrexham AFC",
+      "vis": "Charlton Athletic FC",
+      "cuotas": {
+        "loc": 1.71,
+        "vis": 4.67,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-07T03:40:32.791Z",
+        "masDe25": 1.96,
+        "menosDe25": 1.77,
+        "empate": 3.6
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-575418",
       "dep": "Fútbol",
       "torneo": "UEFA Champions League",
       "ronda": "Jornada 6",
       "inicioUTC": "2026-12-08T20:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "PAE AEK",
-      "vis": "Galatasaray SK",
-      "clima": null,
+      "loc": "SSC Napoli",
+      "vis": "Club Brugge KV",
+      "cuotas": {
+        "loc": 1.75,
+        "vis": 4.02,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-07T03:40:32.928Z",
+        "masDe25": 1.41,
+        "menosDe25": 2.9,
+        "empate": 4.23
+      },
+      "clima": {
+        "estadio": "Stadio Diego Armando Maradona",
+        "techo": false,
+        "lluvia_mm": 0,
+        "viento_kmh": 12,
+        "temp_c": 9
+      },
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-561989",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 20",
+      "inicioUTC": "2026-12-08T20:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "West Ham United FC",
+      "vis": "Middlesbrough FC",
+      "cuotas": {
+        "loc": 2.26,
+        "vis": 2.79,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-07T03:40:32.961Z",
+        "masDe25": 1.53,
+        "menosDe25": 2.43,
+        "empate": 3.65
+      },
+      "clima": {
+        "estadio": "London Stadium",
+        "techo": false,
+        "lluvia_mm": 0,
+        "viento_kmh": 4,
+        "temp_c": 8
+      },
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-575420",
+      "dep": "Fútbol",
+      "torneo": "UEFA Champions League",
+      "ronda": "Jornada 6",
+      "inicioUTC": "2026-12-08T20:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Manchester United FC",
+      "vis": "RB Leipzig",
+      "cuotas": {
+        "loc": 1.99,
+        "vis": 3.2,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-07T03:40:32.994Z",
+        "masDe25": 1.34,
+        "menosDe25": 3.31,
+        "empate": 4.14
+      },
+      "clima": {
+        "estadio": "Old Trafford",
+        "techo": false,
+        "lluvia_mm": 0,
+        "viento_kmh": 5,
+        "temp_c": 8
+      },
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-575416",
+      "dep": "Fútbol",
+      "torneo": "UEFA Champions League",
+      "ronda": "Jornada 6",
+      "inicioUTC": "2026-12-08T20:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Aston Villa FC",
+      "vis": "Paris Saint-Germain FC",
+      "cuotas": {
+        "loc": 3.72,
+        "vis": 1.85,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-07T03:40:32.894Z",
+        "masDe25": 1.45,
+        "menosDe25": 2.76,
+        "empate": 4.06
+      },
+      "clima": {
+        "estadio": "Villa Park",
+        "techo": false,
+        "lluvia_mm": 0,
+        "viento_kmh": 6,
+        "temp_c": 7
+      },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -343,7 +454,7 @@
         "estadio": "Allianz Arena",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 3,
+        "viento_kmh": 2,
         "temp_c": -3
       },
       "lesiones": {
@@ -365,8 +476,8 @@
         "estadio": "Stadio Olimpico",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 5,
-        "temp_c": 3
+        "viento_kmh": 3,
+        "temp_c": 8
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -396,8 +507,8 @@
         "estadio": "Spotify Camp Nou",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 7,
-        "temp_c": 6
+        "viento_kmh": 2,
+        "temp_c": 12
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -431,123 +542,15 @@
       }
     },
     {
-      "id": "fd-575416",
+      "id": "fd-575421",
       "dep": "Fútbol",
       "torneo": "UEFA Champions League",
       "ronda": "Jornada 6",
       "inicioUTC": "2026-12-08T20:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Aston Villa FC",
-      "vis": "Paris Saint-Germain FC",
-      "cuotas": {
-        "loc": 3.72,
-        "vis": 1.85,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-07T03:40:32.894Z",
-        "masDe25": 1.45,
-        "menosDe25": 2.76,
-        "empate": 4.06
-      },
-      "clima": {
-        "estadio": "Villa Park",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 4,
-        "temp_c": 8
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-575418",
-      "dep": "Fútbol",
-      "torneo": "UEFA Champions League",
-      "ronda": "Jornada 6",
-      "inicioUTC": "2026-12-08T20:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "SSC Napoli",
-      "vis": "Club Brugge KV",
-      "cuotas": {
-        "loc": 1.75,
-        "vis": 4.02,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-07T03:40:32.928Z",
-        "masDe25": 1.41,
-        "menosDe25": 2.9,
-        "empate": 4.23
-      },
-      "clima": {
-        "estadio": "Stadio Diego Armando Maradona",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 12,
-        "temp_c": 8
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-561989",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 20",
-      "inicioUTC": "2026-12-08T20:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "West Ham United FC",
-      "vis": "Middlesbrough FC",
-      "cuotas": {
-        "loc": 2.26,
-        "vis": 2.79,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-07T03:40:32.961Z",
-        "masDe25": 1.53,
-        "menosDe25": 2.43,
-        "empate": 3.65
-      },
-      "clima": {
-        "estadio": "London Stadium",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 6,
-        "temp_c": 8
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-575420",
-      "dep": "Fútbol",
-      "torneo": "UEFA Champions League",
-      "ronda": "Jornada 6",
-      "inicioUTC": "2026-12-08T20:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Manchester United FC",
-      "vis": "RB Leipzig",
-      "cuotas": {
-        "loc": 1.99,
-        "vis": 3.2,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-07T03:40:32.994Z",
-        "masDe25": 1.34,
-        "menosDe25": 3.31,
-        "empate": 4.14
-      },
-      "clima": {
-        "estadio": "Old Trafford",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 5,
-        "temp_c": 9
-      },
+      "loc": "PAE AEK",
+      "vis": "Galatasaray SK",
+      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
