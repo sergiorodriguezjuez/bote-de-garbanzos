@@ -1,5 +1,119 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-16T23:10:53.999Z",
-  "partidos": []
+  "generado": "2026-12-17T03:22:59.957Z",
+  "partidos": [
+    {
+      "id": "fd-558482",
+      "dep": "Fútbol",
+      "torneo": "Serie A",
+      "ronda": "Jornada 16",
+      "inicioUTC": "2026-12-18T17:30:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Frosinone Calcio",
+      "vis": "SS Lazio",
+      "cuotas": {
+        "loc": 2.88,
+        "vis": 2.19,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-17T03:22:59.692Z",
+        "masDe25": 1.35,
+        "menosDe25": 3.17,
+        "empate": 3.85
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-558794",
+      "dep": "Fútbol",
+      "torneo": "Eredivisie",
+      "ronda": "Jornada 17",
+      "inicioUTC": "2026-12-18T19:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Telstar 1963",
+      "vis": "Willem II Tilburg",
+      "cuotas": {
+        "loc": 1.71,
+        "vis": 4.22,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-17T03:22:59.750Z",
+        "masDe25": 1.58,
+        "menosDe25": 2.24,
+        "empate": 3.89
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-565894",
+      "dep": "Fútbol",
+      "torneo": "Bundesliga",
+      "ronda": "Jornada 14",
+      "inicioUTC": "2026-12-18T19:30:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "FC Bayern München",
+      "vis": "SV Werder Bremen",
+      "clima": {
+        "estadio": "Allianz Arena",
+        "techo": false,
+        "lluvia_mm": 0,
+        "viento_kmh": 1,
+        "temp_c": -2
+      },
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-558486",
+      "dep": "Fútbol",
+      "torneo": "Serie A",
+      "ronda": "Jornada 16",
+      "inicioUTC": "2026-12-18T19:45:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "US Lecce",
+      "vis": "FC Internazionale Milano",
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562021",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 22",
+      "inicioUTC": "2026-12-18T20:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "West Bromwich Albion FC",
+      "vis": "Sheffield United FC",
+      "cuotas": {
+        "loc": 1.87,
+        "vis": 4.01,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-17T03:22:59.957Z",
+        "masDe25": 1.96,
+        "menosDe25": 1.77,
+        "empate": 3.4
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    }
+  ]
 }
