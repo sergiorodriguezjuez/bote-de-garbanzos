@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-17T12:06:20.515Z",
+  "generado": "2026-12-17T17:59:05.106Z",
   "partidos": [
     {
       "id": "fd-558482",
@@ -65,8 +65,8 @@
         "estadio": "Allianz Arena",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 4,
-        "temp_c": 8
+        "viento_kmh": 5,
+        "temp_c": 4
       },
       "lesiones": {
         "cobertura": "sin confirmar",
