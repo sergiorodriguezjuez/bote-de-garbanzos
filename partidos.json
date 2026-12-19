@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-19T19:31:31.643Z",
+  "generado": "2026-12-19T22:39:45.057Z",
   "partidos": [
     {
       "id": "fd-562014",
@@ -191,9 +191,9 @@
       "clima": {
         "estadio": "Ramón Sánchez-Pizjuán",
         "techo": false,
-        "lluvia_mm": 0.03,
-        "viento_kmh": 16,
-        "temp_c": 15
+        "lluvia_mm": 0,
+        "viento_kmh": 12,
+        "temp_c": 13
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -392,34 +392,6 @@
       }
     },
     {
-      "id": "fd-560692",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Leeds United FC",
-      "vis": "Fulham FC",
-      "cuotas": {
-        "loc": 1.86,
-        "vis": 4.37,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-19T11:14:55.393Z",
-        "masDe25": 2.05,
-        "menosDe25": 1.76,
-        "empate": 3.5
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "3-0"
-      }
-    },
-    {
       "id": "fd-562013",
       "dep": "Fútbol",
       "torneo": "Championship",
@@ -553,8 +525,8 @@
         "estadio": "Etihad Stadium",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 4,
-        "temp_c": 8
+        "viento_kmh": 2,
+        "temp_c": 6
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -594,6 +566,34 @@
       }
     },
     {
+      "id": "fd-560692",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 16",
+      "inicioUTC": "2026-12-19T15:00:00Z",
+      "estado": "FINALIZADO",
+      "loc": "Leeds United FC",
+      "vis": "Fulham FC",
+      "cuotas": {
+        "loc": 1.86,
+        "vis": 4.37,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-19T11:14:55.393Z",
+        "masDe25": 2.05,
+        "menosDe25": 1.76,
+        "empate": 3.5
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      },
+      "marcador": {
+        "txt": "3-0"
+      }
+    },
+    {
       "id": "fd-564791",
       "dep": "Fútbol",
       "torneo": "Primera Division",
@@ -615,8 +615,8 @@
         "estadio": "Mestalla",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 19,
-        "temp_c": 18
+        "viento_kmh": 15,
+        "temp_c": 15
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -676,8 +676,8 @@
       "clima": {
         "estadio": "San Siro",
         "techo": false,
-        "lluvia_mm": 0.5,
-        "viento_kmh": 9,
+        "lluvia_mm": 1,
+        "viento_kmh": 7,
         "temp_c": 8
       },
       "lesiones": {
@@ -711,7 +711,7 @@
         "estadio": "Red Bull Arena Leipzig",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 11,
+        "viento_kmh": 7,
         "temp_c": 6
       },
       "lesiones": {
@@ -745,8 +745,8 @@
         "estadio": "Anfield",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 4,
-        "temp_c": 7
+        "viento_kmh": 3,
+        "temp_c": 5
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -763,7 +763,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-19T17:30:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "CA Osasuna",
       "vis": "Villarreal CF",
       "cuotas": {
@@ -791,7 +791,7 @@
       "torneo": "Eredivisie",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-19T17:45:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "Fortuna Sittard",
       "vis": "Sparta Rotterdam",
       "cuotas": {
@@ -819,7 +819,7 @@
       "torneo": "Primeira Liga",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-19T18:00:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "FC Alverca",
       "vis": "Gil Vicente FC",
       "cuotas": {
@@ -838,7 +838,7 @@
         "vis": []
       },
       "marcador": {
-        "txt": "0-0"
+        "txt": "0-1"
       }
     },
     {
@@ -847,7 +847,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 16",
       "inicioUTC": "2026-12-19T19:45:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "AS Roma",
       "vis": "Juventus FC",
       "cuotas": {
@@ -862,14 +862,17 @@
       "clima": {
         "estadio": "Stadio Olimpico",
         "techo": false,
-        "lluvia_mm": 0.35,
-        "viento_kmh": 13,
+        "lluvia_mm": 0.2,
+        "viento_kmh": 15,
         "temp_c": 16
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-3"
       }
     },
     {
@@ -878,7 +881,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-19T20:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "FC Barcelona",
       "vis": "Real Sociedad de Fútbol",
       "cuotas": {
@@ -893,14 +896,17 @@
       "clima": {
         "estadio": "Spotify Camp Nou",
         "techo": false,
-        "lluvia_mm": 0.08,
-        "viento_kmh": 10,
-        "temp_c": 14
+        "lluvia_mm": 0,
+        "viento_kmh": 5,
+        "temp_c": 12
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "3-0"
       }
     },
     {
@@ -909,7 +915,7 @@
       "torneo": "Eredivisie",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-19T20:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "FC Utrecht",
       "vis": "SC Heerenveen",
       "cuotas": {
@@ -926,6 +932,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-0"
       }
     },
     {
@@ -934,7 +943,7 @@
       "torneo": "Primeira Liga",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-19T20:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "FC Arouca",
       "vis": "Casa Pia AC",
       "cuotas": {
@@ -951,6 +960,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -1106,9 +1118,9 @@
       "clima": {
         "estadio": "Falmer Stadium",
         "techo": false,
-        "lluvia_mm": 0.08,
-        "viento_kmh": 31,
-        "temp_c": 10
+        "lluvia_mm": 0,
+        "viento_kmh": 27,
+        "temp_c": 9
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -1237,8 +1249,8 @@
       "clima": {
         "estadio": "Balaídos",
         "techo": false,
-        "lluvia_mm": 0.48,
-        "viento_kmh": 21,
+        "lluvia_mm": 0.43,
+        "viento_kmh": 23,
         "temp_c": 12
       },
       "lesiones": {
@@ -1334,9 +1346,9 @@
       "clima": {
         "estadio": "Emirates Stadium",
         "techo": false,
-        "lluvia_mm": 0.6,
-        "viento_kmh": 10,
-        "temp_c": 8
+        "lluvia_mm": 0.1,
+        "viento_kmh": 7,
+        "temp_c": 9
       },
       "lesiones": {
         "cobertura": "sin confirmar",
