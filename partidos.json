@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-19T15:58:40.008Z",
+  "generado": "2026-12-19T19:31:31.643Z",
   "partidos": [
     {
       "id": "fd-562014",
@@ -8,7 +8,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T12:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Bristol City FC",
       "vis": "Cardiff City FC",
       "cuotas": {
@@ -25,6 +25,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-4"
       }
     },
     {
@@ -33,7 +36,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 16",
       "inicioUTC": "2026-12-19T12:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Brentford FC",
       "vis": "Newcastle United FC",
       "cuotas": {
@@ -50,6 +53,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-4"
       }
     },
     {
@@ -58,7 +64,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T12:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Millwall FC",
       "vis": "Charlton Athletic FC",
       "cuotas": {
@@ -75,6 +81,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -83,7 +92,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T12:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Swansea City AFC",
       "vis": "Preston North End FC",
       "cuotas": {
@@ -100,6 +109,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -108,7 +120,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T12:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Watford FC",
       "vis": "Bolton Wanderers FC",
       "cuotas": {
@@ -125,6 +137,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "3-2"
       }
     },
     {
@@ -133,7 +148,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T12:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Birmingham City FC",
       "vis": "West Ham United FC",
       "cuotas": {
@@ -150,6 +165,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-2"
       }
     },
     {
@@ -158,7 +176,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-19T13:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Sevilla FC",
       "vis": "Real Racing Club de Santander",
       "cuotas": {
@@ -174,13 +192,16 @@
         "estadio": "Ramón Sánchez-Pizjuán",
         "techo": false,
         "lluvia_mm": 0.03,
-        "viento_kmh": 20,
-        "temp_c": 18
+        "viento_kmh": 16,
+        "temp_c": 15
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "4-0"
       }
     },
     {
@@ -189,7 +210,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 16",
       "inicioUTC": "2026-12-19T14:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "US Sassuolo Calcio",
       "vis": "Parma Calcio 1913",
       "cuotas": {
@@ -206,6 +227,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "4-1"
       }
     },
     {
@@ -214,7 +238,7 @@
       "torneo": "Bundesliga",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-19T14:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Bayer 04 Leverkusen",
       "vis": "Eintracht Frankfurt",
       "clima": null,
@@ -222,6 +246,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "4-1"
       }
     },
     {
@@ -230,7 +257,7 @@
       "torneo": "Bundesliga",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-19T14:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "SV 07 Elversberg",
       "vis": "Hamburger SV",
       "cuotas": {
@@ -247,6 +274,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -255,7 +285,7 @@
       "torneo": "Bundesliga",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-19T14:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "FC Augsburg",
       "vis": "SC Paderborn 07",
       "cuotas": {
@@ -272,6 +302,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "3-2"
       }
     },
     {
@@ -280,7 +313,7 @@
       "torneo": "Bundesliga",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-19T14:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "1. FSV Mainz 05",
       "vis": "1. FC Köln",
       "cuotas": {
@@ -297,6 +330,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "2-2"
       }
     },
     {
@@ -305,7 +341,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Derby County FC",
       "vis": "Lincoln City FC",
       "cuotas": {
@@ -322,6 +358,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -330,7 +369,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Southampton FC",
       "vis": "Blackburn Rovers FC",
       "cuotas": {
@@ -347,6 +386,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "3-2"
       }
     },
     {
@@ -355,7 +397,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 16",
       "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Leeds United FC",
       "vis": "Fulham FC",
       "cuotas": {
@@ -372,6 +414,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "3-0"
       }
     },
     {
@@ -380,7 +425,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Middlesbrough FC",
       "vis": "Portsmouth FC",
       "cuotas": {
@@ -397,6 +442,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-0"
       }
     },
     {
@@ -405,7 +453,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 16",
       "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "AFC Bournemouth",
       "vis": "Coventry City FC",
       "cuotas": {
@@ -422,6 +470,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -430,7 +481,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Wrexham AFC",
       "vis": "Queens Park Rangers FC",
       "cuotas": {
@@ -447,6 +498,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "2-1"
       }
     },
     {
@@ -455,7 +509,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Norwich City FC",
       "vis": "Wolverhampton Wanderers FC",
       "cuotas": {
@@ -472,6 +526,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "3-1"
       }
     },
     {
@@ -480,7 +537,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 16",
       "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Manchester City FC",
       "vis": "Hull City AFC",
       "cuotas": {
@@ -496,13 +553,16 @@
         "estadio": "Etihad Stadium",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 7,
+        "viento_kmh": 4,
         "temp_c": 8
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "2-1"
       }
     },
     {
@@ -511,7 +571,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 22",
       "inicioUTC": "2026-12-19T15:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Burnley FC",
       "vis": "Stoke City FC",
       "cuotas": {
@@ -528,6 +588,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "3-3"
       }
     },
     {
@@ -536,7 +599,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-19T15:15:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Valencia CF",
       "vis": "RCD Espanyol de Barcelona",
       "cuotas": {
@@ -552,13 +615,16 @@
         "estadio": "Mestalla",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 23,
-        "temp_c": 21
+        "viento_kmh": 19,
+        "temp_c": 18
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-2"
       }
     },
     {
@@ -567,7 +633,7 @@
       "torneo": "Eredivisie",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-19T15:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "SBV Excelsior",
       "vis": "AZ",
       "cuotas": {
@@ -584,6 +650,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-3"
       }
     },
     {
@@ -592,7 +661,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 16",
       "inicioUTC": "2026-12-19T17:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "AC Milan",
       "vis": "Como 1907",
       "cuotas": {
@@ -607,14 +676,17 @@
       "clima": {
         "estadio": "San Siro",
         "techo": false,
-        "lluvia_mm": 0.1,
-        "viento_kmh": 3,
+        "lluvia_mm": 0.5,
+        "viento_kmh": 9,
         "temp_c": 8
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
@@ -623,7 +695,7 @@
       "torneo": "Bundesliga",
       "ronda": "Jornada 14",
       "inicioUTC": "2026-12-19T17:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "RB Leipzig",
       "vis": "Borussia Dortmund",
       "cuotas": {
@@ -639,13 +711,16 @@
         "estadio": "Red Bull Arena Leipzig",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 6,
-        "temp_c": 8
+        "viento_kmh": 11,
+        "temp_c": 6
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "2-0"
       }
     },
     {
@@ -654,7 +729,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 16",
       "inicioUTC": "2026-12-19T17:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Liverpool FC",
       "vis": "Tottenham Hotspur FC",
       "cuotas": {
@@ -669,14 +744,17 @@
       "clima": {
         "estadio": "Anfield",
         "techo": false,
-        "lluvia_mm": 0.03,
-        "viento_kmh": 10,
-        "temp_c": 8
+        "lluvia_mm": 0,
+        "viento_kmh": 4,
+        "temp_c": 7
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "2-1"
       }
     },
     {
@@ -685,7 +763,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-19T17:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "CA Osasuna",
       "vis": "Villarreal CF",
       "cuotas": {
@@ -702,6 +780,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-3"
       }
     },
     {
@@ -710,7 +791,7 @@
       "torneo": "Eredivisie",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-19T17:45:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Fortuna Sittard",
       "vis": "Sparta Rotterdam",
       "cuotas": {
@@ -727,6 +808,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-2"
       }
     },
     {
@@ -735,7 +819,7 @@
       "torneo": "Primeira Liga",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-19T18:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "FC Alverca",
       "vis": "Gil Vicente FC",
       "cuotas": {
@@ -752,6 +836,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-0"
       }
     },
     {
@@ -775,9 +862,9 @@
       "clima": {
         "estadio": "Stadio Olimpico",
         "techo": false,
-        "lluvia_mm": 0.2,
-        "viento_kmh": 10,
-        "temp_c": 15
+        "lluvia_mm": 0.35,
+        "viento_kmh": 13,
+        "temp_c": 16
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -806,9 +893,9 @@
       "clima": {
         "estadio": "Spotify Camp Nou",
         "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 13,
-        "temp_c": 16
+        "lluvia_mm": 0.08,
+        "viento_kmh": 10,
+        "temp_c": 14
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -1019,9 +1106,9 @@
       "clima": {
         "estadio": "Falmer Stadium",
         "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 26,
-        "temp_c": 9
+        "lluvia_mm": 0.08,
+        "viento_kmh": 31,
+        "temp_c": 10
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -1150,9 +1237,9 @@
       "clima": {
         "estadio": "Balaídos",
         "techo": false,
-        "lluvia_mm": 0.28,
-        "viento_kmh": 25,
-        "temp_c": 11
+        "lluvia_mm": 0.48,
+        "viento_kmh": 21,
+        "temp_c": 12
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -1247,8 +1334,8 @@
       "clima": {
         "estadio": "Emirates Stadium",
         "techo": false,
-        "lluvia_mm": 0.08,
-        "viento_kmh": 6,
+        "lluvia_mm": 0.6,
+        "viento_kmh": 10,
         "temp_c": 8
       },
       "lesiones": {
