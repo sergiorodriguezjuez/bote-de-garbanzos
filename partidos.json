@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-20T01:33:42.256Z",
+  "generado": "2026-12-20T11:24:21.145Z",
   "partidos": [
     {
       "id": "fd-558798",
@@ -180,35 +180,10 @@
       "clima": {
         "estadio": "Falmer Stadium",
         "techo": false,
-        "lluvia_mm": 0.05,
-        "viento_kmh": 7,
-        "temp_c": 8
+        "lluvia_mm": 0,
+        "viento_kmh": 23,
+        "temp_c": 7
       },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-558488",
-      "dep": "Fútbol",
-      "torneo": "Serie A",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T14:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Venezia FC",
-      "vis": "AC Monza",
-      "cuotas": {
-        "loc": 2.3,
-        "vis": 3.11,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.094Z",
-        "masDe25": 1.86,
-        "menosDe25": 1.94,
-        "empate": 3.32
-      },
-      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -231,6 +206,31 @@
         "actualizado": "2026-12-20T01:33:42.094Z",
         "masDe25": 2.05,
         "menosDe25": 1.76,
+        "empate": 3.32
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-558488",
+      "dep": "Fútbol",
+      "torneo": "Serie A",
+      "ronda": "Jornada 16",
+      "inicioUTC": "2026-12-20T14:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Venezia FC",
+      "vis": "AC Monza",
+      "cuotas": {
+        "loc": 2.3,
+        "vis": 3.11,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-20T01:33:42.094Z",
+        "masDe25": 1.86,
+        "menosDe25": 1.94,
         "empate": 3.32
       },
       "clima": null,
@@ -286,8 +286,8 @@
       "clima": {
         "estadio": "Balaídos",
         "techo": false,
-        "lluvia_mm": 0.03,
-        "viento_kmh": 24,
+        "lluvia_mm": 0,
+        "viento_kmh": 13,
         "temp_c": 13
       },
       "lesiones": {
@@ -367,9 +367,9 @@
       "clima": {
         "estadio": "Emirates Stadium",
         "techo": false,
-        "lluvia_mm": 0.08,
-        "viento_kmh": 6,
-        "temp_c": 9
+        "lluvia_mm": 0,
+        "viento_kmh": 19,
+        "temp_c": 7
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -664,9 +664,9 @@
       "clima": {
         "estadio": "San Mamés",
         "techo": false,
-        "lluvia_mm": 0.6,
-        "viento_kmh": 27,
-        "temp_c": 10
+        "lluvia_mm": 0,
+        "viento_kmh": 30,
+        "temp_c": 13
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -695,9 +695,9 @@
       "clima": {
         "estadio": "Stamford Bridge",
         "techo": false,
-        "lluvia_mm": 0.03,
-        "viento_kmh": 8,
-        "temp_c": 9
+        "lluvia_mm": 0,
+        "viento_kmh": 17,
+        "temp_c": 8
       },
       "lesiones": {
         "cobertura": "sin confirmar",
