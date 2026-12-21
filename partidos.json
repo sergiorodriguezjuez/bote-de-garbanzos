@@ -1,698 +1,7 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-20T23:44:34.952Z",
+  "generado": "2026-12-21T13:51:06.061Z",
   "partidos": [
-    {
-      "id": "fd-558798",
-      "dep": "Fútbol",
-      "torneo": "Eredivisie",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T11:15:00Z",
-      "estado": "FINALIZADO",
-      "loc": "NEC",
-      "vis": "ADO Den Haag",
-      "cuotas": {
-        "loc": 1.44,
-        "vis": 5.8,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:41.856Z",
-        "masDe25": 1.35,
-        "menosDe25": 3.02,
-        "empate": 4.84
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "3-0"
-      }
-    },
-    {
-      "id": "fd-558484",
-      "dep": "Fútbol",
-      "torneo": "Serie A",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T11:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "ACF Fiorentina",
-      "vis": "Bologna FC 1909",
-      "cuotas": {
-        "loc": 2.17,
-        "vis": 3.36,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:41.902Z",
-        "masDe25": 1.89,
-        "menosDe25": 1.9,
-        "empate": 3.36
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-3"
-      }
-    },
-    {
-      "id": "fd-564795",
-      "dep": "Fútbol",
-      "torneo": "Primera Division",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T13:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Rayo Vallecano de Madrid",
-      "vis": "Málaga CF",
-      "cuotas": {
-        "loc": 1.55,
-        "vis": 5.62,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:41.957Z",
-        "masDe25": 1.63,
-        "menosDe25": 2.24,
-        "empate": 4.29
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "3-2"
-      }
-    },
-    {
-      "id": "fd-558797",
-      "dep": "Fútbol",
-      "torneo": "Eredivisie",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T13:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Feyenoord Rotterdam",
-      "vis": "FC Twente '65",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-4"
-      }
-    },
-    {
-      "id": "fd-558792",
-      "dep": "Fútbol",
-      "torneo": "Eredivisie",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T13:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "SC Cambuur-Leeuwarden",
-      "vis": "FC Groningen",
-      "cuotas": {
-        "loc": 2.61,
-        "vis": 2.35,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:41.958Z",
-        "masDe25": 1.39,
-        "menosDe25": 2.83,
-        "empate": 3.69
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-2"
-      }
-    },
-    {
-      "id": "fd-560694",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T14:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Nottingham Forest FC",
-      "vis": "Everton FC",
-      "cuotas": {
-        "loc": 2.16,
-        "vis": 3.46,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.094Z",
-        "masDe25": 2.05,
-        "menosDe25": 1.76,
-        "empate": 3.32
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "2-1"
-      }
-    },
-    {
-      "id": "fd-558488",
-      "dep": "Fútbol",
-      "torneo": "Serie A",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T14:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Venezia FC",
-      "vis": "AC Monza",
-      "cuotas": {
-        "loc": 2.3,
-        "vis": 3.11,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.094Z",
-        "masDe25": 1.86,
-        "menosDe25": 1.94,
-        "empate": 3.32
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-2"
-      }
-    },
-    {
-      "id": "fd-560697",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T14:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Sunderland AFC",
-      "vis": "Crystal Palace FC",
-      "cuotas": {
-        "loc": 2.36,
-        "vis": 3.06,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.016Z",
-        "masDe25": 2,
-        "menosDe25": 1.81,
-        "empate": 3.31
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "2-2"
-      }
-    },
-    {
-      "id": "fd-558487",
-      "dep": "Fútbol",
-      "torneo": "Serie A",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T14:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Torino FC",
-      "vis": "Cagliari Calcio",
-      "cuotas": {
-        "loc": 2.03,
-        "vis": 3.95,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.016Z",
-        "masDe25": 2.08,
-        "menosDe25": 1.73,
-        "empate": 3.2
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-0"
-      }
-    },
-    {
-      "id": "fd-560693",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T14:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Brighton & Hove Albion FC",
-      "vis": "Ipswich Town FC",
-      "clima": {
-        "estadio": "Falmer Stadium",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 16,
-        "temp_c": 7
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "4-0"
-      }
-    },
-    {
-      "id": "fd-565897",
-      "dep": "Fútbol",
-      "torneo": "Bundesliga",
-      "ronda": "Jornada 14",
-      "inicioUTC": "2026-12-20T14:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "SC Freiburg",
-      "vis": "VfB Stuttgart",
-      "cuotas": {
-        "loc": 1.98,
-        "vis": 3.53,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.137Z",
-        "masDe25": 1.58,
-        "menosDe25": 2.4,
-        "empate": 3.65
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "2-1"
-      }
-    },
-    {
-      "id": "fd-564794",
-      "dep": "Fútbol",
-      "torneo": "Primera Division",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T15:15:00Z",
-      "estado": "FINALIZADO",
-      "loc": "RC Celta de Vigo",
-      "vis": "Club Atlético de Madrid",
-      "cuotas": {
-        "loc": 3.67,
-        "vis": 2.05,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.137Z",
-        "masDe25": 2,
-        "menosDe25": 1.81,
-        "empate": 3.39
-      },
-      "clima": {
-        "estadio": "Balaídos",
-        "techo": false,
-        "lluvia_mm": 0.13,
-        "viento_kmh": 3,
-        "temp_c": 11
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "0-2"
-      }
-    },
-    {
-      "id": "fd-567390",
-      "dep": "Fútbol",
-      "torneo": "Primeira Liga",
-      "ronda": "Jornada 15",
-      "inicioUTC": "2026-12-20T15:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "CD Nacional",
-      "vis": "Moreirense FC",
-      "cuotas": {
-        "loc": 2.42,
-        "vis": 2.99,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.201Z",
-        "masDe25": 2.3,
-        "menosDe25": 1.56,
-        "empate": 2.99
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-1"
-      }
-    },
-    {
-      "id": "fd-558796",
-      "dep": "Fútbol",
-      "torneo": "Eredivisie",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T15:45:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Go Ahead Eagles",
-      "vis": "AFC Ajax",
-      "cuotas": {
-        "loc": 4.77,
-        "vis": 1.55,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.201Z",
-        "masDe25": 1.33,
-        "menosDe25": 3.11,
-        "empate": 4.46
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "0-0"
-      }
-    },
-    {
-      "id": "fd-560699",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T16:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Arsenal FC",
-      "vis": "Manchester United FC",
-      "cuotas": {
-        "loc": 1.38,
-        "vis": 7.1,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.201Z",
-        "masDe25": 1.44,
-        "menosDe25": 2.79,
-        "empate": 5.35
-      },
-      "clima": {
-        "estadio": "Emirates Stadium",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 14,
-        "temp_c": 8
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "3-2"
-      }
-    },
-    {
-      "id": "fd-565900",
-      "dep": "Fútbol",
-      "torneo": "Bundesliga",
-      "ronda": "Jornada 14",
-      "inicioUTC": "2026-12-20T16:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "1. FC Union Berlin",
-      "vis": "TSG 1899 Hoffenheim",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-5"
-      }
-    },
-    {
-      "id": "fd-558485",
-      "dep": "Fútbol",
-      "torneo": "Serie A",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T17:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Genoa CFC",
-      "vis": "Udinese Calcio",
-      "cuotas": {
-        "loc": 2.26,
-        "vis": 3.44,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.218Z",
-        "masDe25": 2.31,
-        "menosDe25": 1.6,
-        "empate": 3.07
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "0-2"
-      }
-    },
-    {
-      "id": "fd-564789",
-      "dep": "Fútbol",
-      "torneo": "Primera Division",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T17:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Getafe CF",
-      "vis": "Levante UD",
-      "cuotas": {
-        "loc": 2.37,
-        "vis": 3.2,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.219Z",
-        "masDe25": 2.24,
-        "menosDe25": 1.63,
-        "empate": 3.11
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-0"
-      }
-    },
-    {
-      "id": "fd-564790",
-      "dep": "Fútbol",
-      "torneo": "Primera Division",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T17:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Deportivo Alavés",
-      "vis": "Elche CF",
-      "cuotas": {
-        "loc": 1.8,
-        "vis": 4.42,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.218Z",
-        "masDe25": 1.87,
-        "menosDe25": 1.92,
-        "empate": 3.61
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "2-0"
-      }
-    },
-    {
-      "id": "fd-567386",
-      "dep": "Fútbol",
-      "torneo": "Primeira Liga",
-      "ronda": "Jornada 15",
-      "inicioUTC": "2026-12-20T18:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "CF Estrela da Amadora",
-      "vis": "CS Marítimo",
-      "cuotas": {
-        "loc": 1.99,
-        "vis": 3.55,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.219Z",
-        "masDe25": 1.95,
-        "menosDe25": 1.79,
-        "empate": 3.35
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-1"
-      }
-    },
-    {
-      "id": "fd-565893",
-      "dep": "Fútbol",
-      "torneo": "Bundesliga",
-      "ronda": "Jornada 14",
-      "inicioUTC": "2026-12-20T18:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "FC Schalke 04",
-      "vis": "Borussia Mönchengladbach",
-      "cuotas": {
-        "loc": 2.15,
-        "vis": 3.05,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.219Z",
-        "masDe25": 1.59,
-        "menosDe25": 2.31,
-        "empate": 3.72
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "2-1"
-      }
-    },
-    {
-      "id": "fd-558795",
-      "dep": "Fútbol",
-      "torneo": "Eredivisie",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T19:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "PSV",
-      "vis": "PEC Zwolle",
-      "cuotas": {
-        "loc": 1.1,
-        "vis": 16.27,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.220Z",
-        "masDe25": 1.17,
-        "menosDe25": 4.61,
-        "empate": 10.01
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-0"
-      }
-    },
-    {
-      "id": "fd-558483",
-      "dep": "Fútbol",
-      "torneo": "Serie A",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-20T19:45:00Z",
-      "estado": "FINALIZADO",
-      "loc": "Atalanta BC",
-      "vis": "SSC Napoli",
-      "cuotas": {
-        "loc": 2.43,
-        "vis": 2.58,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.220Z",
-        "masDe25": 1.46,
-        "menosDe25": 2.7,
-        "empate": 3.81
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "2-2"
-      }
-    },
-    {
-      "id": "fd-564796",
-      "dep": "Fútbol",
-      "torneo": "Primera Division",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-20T20:00:00Z",
-      "estado": "FINALIZADO",
-      "loc": "RC Deportivo La Coruña",
-      "vis": "Real Madrid CF",
-      "cuotas": {
-        "loc": 11.83,
-        "vis": 1.21,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.221Z",
-        "masDe25": 1.33,
-        "menosDe25": 3.28,
-        "empate": 7.04
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "0-3"
-      }
-    },
-    {
-      "id": "fd-567389",
-      "dep": "Fútbol",
-      "torneo": "Primeira Liga",
-      "ronda": "Jornada 15",
-      "inicioUTC": "2026-12-20T20:30:00Z",
-      "estado": "FINALIZADO",
-      "loc": "CD Santa Clara",
-      "vis": "Vitória SC",
-      "cuotas": {
-        "loc": 2.41,
-        "vis": 2.88,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.221Z",
-        "masDe25": 2.14,
-        "menosDe25": 1.65,
-        "empate": 3.12
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-1"
-      }
-    },
     {
       "id": "fd-567383",
       "dep": "Fútbol",
@@ -703,15 +12,46 @@
       "loc": "Rio Ave FC",
       "vis": "Sport Lisboa e Benfica",
       "cuotas": {
-        "loc": 16.45,
-        "vis": 1.1,
+        "loc": 21.06,
+        "vis": 1.08,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.221Z",
-        "masDe25": 1.24,
-        "menosDe25": 3.7,
-        "empate": 8.93
+        "actualizado": "2026-12-21T13:51:05.638Z",
+        "masDe25": 1.21,
+        "menosDe25": 4.15,
+        "empate": 10.45
       },
       "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-560701",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 16",
+      "inicioUTC": "2026-12-21T20:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Chelsea FC",
+      "vis": "Aston Villa FC",
+      "cuotas": {
+        "loc": 2.04,
+        "vis": 3.38,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-21T13:51:05.719Z",
+        "masDe25": 1.54,
+        "menosDe25": 2.5,
+        "empate": 3.76
+      },
+      "clima": {
+        "estadio": "Stamford Bridge",
+        "techo": false,
+        "lluvia_mm": 0.23,
+        "viento_kmh": 14,
+        "temp_c": 8
+      },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -729,50 +69,19 @@
       "vis": "Real Betis Balompié",
       "cuotas": {
         "loc": 1.9,
-        "vis": 3.72,
+        "vis": 3.74,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.221Z",
-        "masDe25": 1.67,
-        "menosDe25": 2.15,
-        "empate": 3.74
+        "actualizado": "2026-12-21T13:51:06.015Z",
+        "masDe25": 1.58,
+        "menosDe25": 2.3,
+        "empate": 3.84
       },
       "clima": {
         "estadio": "San Mamés",
         "techo": false,
-        "lluvia_mm": 0.2,
-        "viento_kmh": 22,
-        "temp_c": 11
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560701",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 16",
-      "inicioUTC": "2026-12-21T20:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Chelsea FC",
-      "vis": "Aston Villa FC",
-      "cuotas": {
-        "loc": 2.01,
-        "vis": 3.35,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.238Z",
-        "masDe25": 1.5,
-        "menosDe25": 2.59,
-        "empate": 3.81
-      },
-      "clima": {
-        "estadio": "Stamford Bridge",
-        "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 12,
-        "temp_c": 8
+        "viento_kmh": 9,
+        "temp_c": 12
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -790,14 +99,55 @@
       "loc": "FC Famalicão",
       "vis": "FC Porto",
       "cuotas": {
-        "loc": 7.05,
-        "vis": 1.4,
+        "loc": 8.76,
+        "vis": 1.33,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-20T01:33:42.255Z",
-        "masDe25": 1.8,
-        "menosDe25": 1.93,
-        "empate": 4.37
+        "actualizado": "2026-12-21T13:51:06.060Z",
+        "masDe25": 1.77,
+        "menosDe25": 1.98,
+        "empate": 4.83
       },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-567384",
+      "dep": "Fútbol",
+      "torneo": "Primeira Liga",
+      "ronda": "Jornada 15",
+      "inicioUTC": "2026-12-22T18:45:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Sporting Clube de Braga",
+      "vis": "Académico de Viseu FC",
+      "cuotas": {
+        "loc": 1.38,
+        "vis": 7.2,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-21T13:51:06.060Z",
+        "masDe25": 1.66,
+        "menosDe25": 2.1,
+        "empate": 4.57
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-567385",
+      "dep": "Fútbol",
+      "torneo": "Primeira Liga",
+      "ronda": "Jornada 15",
+      "inicioUTC": "2026-12-22T20:45:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Sporting Clube de Portugal",
+      "vis": "GD Estoril Praia",
       "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
