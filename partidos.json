@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-21T13:51:06.061Z",
+  "generado": "2026-12-21T21:54:09.541Z",
   "partidos": [
     {
       "id": "fd-567383",
@@ -8,7 +8,7 @@
       "torneo": "Primeira Liga",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-21T18:45:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Rio Ave FC",
       "vis": "Sport Lisboa e Benfica",
       "cuotas": {
@@ -25,6 +25,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "2-5"
       }
     },
     {
@@ -33,7 +36,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 16",
       "inicioUTC": "2026-12-21T20:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Chelsea FC",
       "vis": "Aston Villa FC",
       "cuotas": {
@@ -48,7 +51,7 @@
       "clima": {
         "estadio": "Stamford Bridge",
         "techo": false,
-        "lluvia_mm": 0.23,
+        "lluvia_mm": 0,
         "viento_kmh": 14,
         "temp_c": 8
       },
@@ -56,6 +59,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "0-2"
       }
     },
     {
@@ -64,7 +70,7 @@
       "torneo": "Primera Division",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-21T20:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Athletic Club",
       "vis": "Real Betis Balompié",
       "cuotas": {
@@ -79,14 +85,17 @@
       "clima": {
         "estadio": "San Mamés",
         "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 9,
+        "lluvia_mm": 0.1,
+        "viento_kmh": 19,
         "temp_c": 12
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "2-1"
       }
     },
     {
@@ -95,7 +104,7 @@
       "torneo": "Primeira Liga",
       "ronda": "Jornada 15",
       "inicioUTC": "2026-12-21T20:45:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "FC Famalicão",
       "vis": "FC Porto",
       "cuotas": {
@@ -112,6 +121,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-3"
       }
     },
     {
