@@ -1,50 +1,5 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-22T19:58:11.959Z",
-  "partidos": [
-    {
-      "id": "fd-567384",
-      "dep": "Fútbol",
-      "torneo": "Primeira Liga",
-      "ronda": "Jornada 15",
-      "inicioUTC": "2026-12-22T18:45:00Z",
-      "estado": "EN_JUEGO",
-      "loc": "Sporting Clube de Braga",
-      "vis": "Académico de Viseu FC",
-      "cuotas": {
-        "loc": 1.38,
-        "vis": 7.2,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-21T13:51:06.060Z",
-        "masDe25": 1.66,
-        "menosDe25": 2.1,
-        "empate": 4.57
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      },
-      "marcador": {
-        "txt": "1-0"
-      }
-    },
-    {
-      "id": "fd-567385",
-      "dep": "Fútbol",
-      "torneo": "Primeira Liga",
-      "ronda": "Jornada 15",
-      "inicioUTC": "2026-12-22T20:45:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Sporting Clube de Portugal",
-      "vis": "GD Estoril Praia",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    }
-  ]
+  "generado": "2026-12-23T00:10:17.012Z",
+  "partidos": []
 }
