@@ -1,24 +1,24 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-26T03:15:35.671Z",
+  "generado": "2026-12-26T12:08:56.611Z",
   "partidos": [
     {
-      "id": "fd-562026",
+      "id": "fd-562025",
       "dep": "Fútbol",
       "torneo": "Championship",
       "ronda": "Jornada 23",
       "inicioUTC": "2026-12-26T12:30:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Sheffield United FC",
-      "vis": "Middlesbrough FC",
+      "loc": "Bolton Wanderers FC",
+      "vis": "Burnley FC",
       "cuotas": {
-        "loc": 3.16,
-        "vis": 2.12,
+        "loc": 2.23,
+        "vis": 2.86,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-25T12:51:18.148Z",
-        "masDe25": 1.8,
-        "menosDe25": 1.94,
-        "empate": 3.46
+        "actualizado": "2026-12-25T12:51:18.149Z",
+        "masDe25": 1.6,
+        "menosDe25": 2.21,
+        "empate": 3.59
       },
       "clima": null,
       "lesiones": {
@@ -49,7 +49,7 @@
         "estadio": "Villa Park",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 18,
+        "viento_kmh": 25,
         "temp_c": 12
       },
       "lesiones": {
@@ -59,121 +59,21 @@
       }
     },
     {
-      "id": "fd-562025",
+      "id": "fd-562026",
       "dep": "Fútbol",
       "torneo": "Championship",
       "ronda": "Jornada 23",
       "inicioUTC": "2026-12-26T12:30:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Bolton Wanderers FC",
-      "vis": "Burnley FC",
+      "loc": "Sheffield United FC",
+      "vis": "Middlesbrough FC",
       "cuotas": {
-        "loc": 2.23,
-        "vis": 2.86,
+        "loc": 3.16,
+        "vis": 2.12,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-25T12:51:18.149Z",
-        "masDe25": 1.6,
-        "menosDe25": 2.21,
-        "empate": 3.59
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562030",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Wolverhampton Wanderers FC",
-      "vis": "Swansea City AFC",
-      "cuotas": {
-        "loc": 1.5,
-        "vis": 5.74,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-25T12:51:18.292Z",
-        "masDe25": 1.63,
-        "menosDe25": 2.17,
-        "empate": 4.24
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562036",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Charlton Athletic FC",
-      "vis": "Southampton FC",
-      "cuotas": {
-        "loc": 3.67,
-        "vis": 1.88,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-25T12:51:18.292Z",
-        "masDe25": 1.66,
-        "menosDe25": 2.11,
-        "empate": 3.67
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562032",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Stoke City FC",
-      "vis": "Wrexham AFC",
-      "cuotas": {
-        "loc": 2.19,
-        "vis": 3.46,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-25T12:51:18.293Z",
-        "masDe25": 2.33,
-        "menosDe25": 1.54,
-        "empate": 3.04
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562028",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Blackburn Rovers FC",
-      "vis": "Birmingham City FC",
-      "cuotas": {
-        "loc": 3.37,
-        "vis": 2.04,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-25T12:51:18.294Z",
-        "masDe25": 1.79,
-        "menosDe25": 1.93,
+        "actualizado": "2026-12-25T12:51:18.148Z",
+        "masDe25": 1.8,
+        "menosDe25": 1.94,
         "empate": 3.46
       },
       "clima": null,
@@ -184,22 +84,22 @@
       }
     },
     {
-      "id": "fd-562034",
+      "id": "fd-562033",
       "dep": "Fútbol",
       "torneo": "Championship",
       "ronda": "Jornada 23",
       "inicioUTC": "2026-12-26T15:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Lincoln City FC",
-      "vis": "West Bromwich Albion FC",
+      "loc": "Cardiff City FC",
+      "vis": "Millwall FC",
       "cuotas": {
-        "loc": 3.85,
-        "vis": 1.93,
+        "loc": 2.04,
+        "vis": 3.06,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-25T12:51:18.292Z",
-        "masDe25": 2.08,
-        "menosDe25": 1.68,
-        "empate": 3.33
+        "actualizado": "2026-12-25T12:51:18.328Z",
+        "masDe25": 1.43,
+        "menosDe25": 2.77,
+        "empate": 3.81
       },
       "clima": null,
       "lesiones": {
@@ -209,15 +109,30 @@
       }
     },
     {
-      "id": "fd-560708",
+      "id": "fd-562029",
       "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 17",
+      "torneo": "Championship",
+      "ronda": "Jornada 23",
       "inicioUTC": "2026-12-26T15:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Fulham FC",
-      "vis": "Brighton & Hove Albion FC",
-      "clima": null,
+      "loc": "West Ham United FC",
+      "vis": "Norwich City FC",
+      "cuotas": {
+        "loc": 1.69,
+        "vis": 4.3,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-25T12:51:18.294Z",
+        "masDe25": 1.55,
+        "menosDe25": 2.3,
+        "empate": 3.94
+      },
+      "clima": {
+        "estadio": "London Stadium",
+        "techo": false,
+        "lluvia_mm": 0,
+        "viento_kmh": 25,
+        "temp_c": 13
+      },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -271,7 +186,7 @@
         "estadio": "Tottenham Hotspur Stadium",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 17,
+        "viento_kmh": 25,
         "temp_c": 13
       },
       "lesiones": {
@@ -381,22 +296,22 @@
       }
     },
     {
-      "id": "fd-562033",
+      "id": "fd-562028",
       "dep": "Fútbol",
       "torneo": "Championship",
       "ronda": "Jornada 23",
       "inicioUTC": "2026-12-26T15:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Cardiff City FC",
-      "vis": "Millwall FC",
+      "loc": "Blackburn Rovers FC",
+      "vis": "Birmingham City FC",
       "cuotas": {
-        "loc": 2.04,
-        "vis": 3.06,
+        "loc": 3.37,
+        "vis": 2.04,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-25T12:51:18.328Z",
-        "masDe25": 1.43,
-        "menosDe25": 2.77,
-        "empate": 3.81
+        "actualizado": "2026-12-25T12:51:18.294Z",
+        "masDe25": 1.79,
+        "menosDe25": 1.93,
+        "empate": 3.46
       },
       "clima": null,
       "lesiones": {
@@ -406,30 +321,115 @@
       }
     },
     {
-      "id": "fd-562029",
+      "id": "fd-562034",
       "dep": "Fútbol",
       "torneo": "Championship",
       "ronda": "Jornada 23",
       "inicioUTC": "2026-12-26T15:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "West Ham United FC",
-      "vis": "Norwich City FC",
+      "loc": "Lincoln City FC",
+      "vis": "West Bromwich Albion FC",
       "cuotas": {
-        "loc": 1.69,
-        "vis": 4.3,
+        "loc": 3.85,
+        "vis": 1.93,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-25T12:51:18.294Z",
-        "masDe25": 1.55,
-        "menosDe25": 2.3,
-        "empate": 3.94
+        "actualizado": "2026-12-25T12:51:18.292Z",
+        "masDe25": 2.08,
+        "menosDe25": 1.68,
+        "empate": 3.33
       },
-      "clima": {
-        "estadio": "London Stadium",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 17,
-        "temp_c": 13
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-560708",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 17",
+      "inicioUTC": "2026-12-26T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Fulham FC",
+      "vis": "Brighton & Hove Albion FC",
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562030",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 23",
+      "inicioUTC": "2026-12-26T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Wolverhampton Wanderers FC",
+      "vis": "Swansea City AFC",
+      "cuotas": {
+        "loc": 1.5,
+        "vis": 5.74,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-25T12:51:18.292Z",
+        "masDe25": 1.63,
+        "menosDe25": 2.17,
+        "empate": 4.24
       },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562036",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 23",
+      "inicioUTC": "2026-12-26T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Charlton Athletic FC",
+      "vis": "Southampton FC",
+      "cuotas": {
+        "loc": 3.67,
+        "vis": 1.88,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-25T12:51:18.292Z",
+        "masDe25": 1.66,
+        "menosDe25": 2.11,
+        "empate": 3.67
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562032",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 23",
+      "inicioUTC": "2026-12-26T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Stoke City FC",
+      "vis": "Wrexham AFC",
+      "cuotas": {
+        "loc": 2.19,
+        "vis": 3.46,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-25T12:51:18.293Z",
+        "masDe25": 2.33,
+        "menosDe25": 1.54,
+        "empate": 3.04
+      },
+      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -482,9 +482,9 @@
       "clima": {
         "estadio": "St James' Park",
         "techo": false,
-        "lluvia_mm": 0,
+        "lluvia_mm": 0.03,
         "viento_kmh": 27,
-        "temp_c": 13
+        "temp_c": 9
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -563,9 +563,9 @@
       "clima": {
         "estadio": "Old Trafford",
         "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 20,
-        "temp_c": 13
+        "lluvia_mm": 0.68,
+        "viento_kmh": 25,
+        "temp_c": 10
       },
       "lesiones": {
         "cobertura": "sin confirmar",
