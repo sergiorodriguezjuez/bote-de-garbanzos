@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-27T18:09:59.822Z",
+  "generado": "2026-12-27T22:32:12.070Z",
   "partidos": [
     {
       "id": "fd-560706",
@@ -64,7 +64,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-27T16:30:00Z",
-      "estado": "EN_JUEGO",
+      "estado": "FINALIZADO",
       "loc": "Manchester United FC",
       "vis": "Nottingham Forest FC",
       "cuotas": {
@@ -79,7 +79,7 @@
       "clima": {
         "estadio": "Old Trafford",
         "techo": false,
-        "lluvia_mm": 0.03,
+        "lluvia_mm": 0,
         "viento_kmh": 25,
         "temp_c": 11
       },
@@ -98,7 +98,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 17",
       "inicioUTC": "2026-12-27T19:00:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "FINALIZADO",
       "loc": "Crystal Palace FC",
       "vis": "Arsenal FC",
       "cuotas": {
@@ -115,6 +115,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-1"
       }
     },
     {
