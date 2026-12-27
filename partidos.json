@@ -1,344 +1,7 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-26T21:14:10.213Z",
+  "generado": "2026-12-27T00:58:10.109Z",
   "partidos": [
-    {
-      "id": "fd-562026",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T12:30:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Sheffield United FC",
-      "vis": "Middlesbrough FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560702",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-26T12:30:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Aston Villa FC",
-      "vis": "Leeds United FC",
-      "clima": {
-        "estadio": "Villa Park",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 15,
-        "temp_c": 6
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562025",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T12:30:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Bolton Wanderers FC",
-      "vis": "Burnley FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562034",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Lincoln City FC",
-      "vis": "West Bromwich Albion FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560708",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Fulham FC",
-      "vis": "Brighton & Hove Albion FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562030",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Wolverhampton Wanderers FC",
-      "vis": "Swansea City AFC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562036",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Charlton Athletic FC",
-      "vis": "Southampton FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562032",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Stoke City FC",
-      "vis": "Wrexham AFC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562028",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Blackburn Rovers FC",
-      "vis": "Birmingham City FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562029",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "West Ham United FC",
-      "vis": "Norwich City FC",
-      "clima": {
-        "estadio": "London Stadium",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 16,
-        "temp_c": 8
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562035",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Preston North End FC",
-      "vis": "Derby County FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560709",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Tottenham Hotspur FC",
-      "vis": "AFC Bournemouth",
-      "clima": {
-        "estadio": "Tottenham Hotspur Stadium",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 16,
-        "temp_c": 8
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562031",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Queens Park Rangers FC",
-      "vis": "Bristol City FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560705",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Everton FC",
-      "vis": "Sunderland AFC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562027",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Portsmouth FC",
-      "vis": "Watford FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560711",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Ipswich Town FC",
-      "vis": "Brentford FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562033",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 23",
-      "inicioUTC": "2026-12-26T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Cardiff City FC",
-      "vis": "Millwall FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560710",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-26T17:30:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Hull City AFC",
-      "vis": "Liverpool FC",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560707",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2026-12-26T20:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Newcastle United FC",
-      "vis": "Manchester City FC",
-      "cuotas": {
-        "loc": 3.68,
-        "vis": 1.92,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-26T17:46:35.264Z",
-        "masDe25": 1.5,
-        "menosDe25": 2.58,
-        "empate": 3.86
-      },
-      "clima": {
-        "estadio": "St James' Park",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 22,
-        "temp_c": 6
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
     {
       "id": "fd-560706",
       "dep": "Fútbol",
@@ -410,9 +73,9 @@
       "clima": {
         "estadio": "Old Trafford",
         "techo": false,
-        "lluvia_mm": 0.15,
+        "lluvia_mm": 0.18,
         "viento_kmh": 17,
-        "temp_c": 7
+        "temp_c": 6
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -437,6 +100,81 @@
         "masDe25": 1.58,
         "menosDe25": 2.36,
         "empate": 4.97
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-567399",
+      "dep": "Fútbol",
+      "torneo": "Primeira Liga",
+      "ronda": "Jornada 16",
+      "inicioUTC": "2026-12-28T18:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "CS Marítimo",
+      "vis": "Sporting Clube de Braga",
+      "cuotas": {
+        "loc": 5.05,
+        "vis": 1.61,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-27T00:58:10.108Z",
+        "masDe25": 1.9,
+        "menosDe25": 1.83,
+        "empate": 3.74
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-567398",
+      "dep": "Fútbol",
+      "torneo": "Primeira Liga",
+      "ronda": "Jornada 16",
+      "inicioUTC": "2026-12-28T18:45:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Gil Vicente FC",
+      "vis": "FC Arouca",
+      "cuotas": {
+        "loc": 2.01,
+        "vis": 3.53,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-27T00:58:10.108Z",
+        "masDe25": 2.04,
+        "menosDe25": 1.71,
+        "empate": 3.25
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-567394",
+      "dep": "Fútbol",
+      "torneo": "Primeira Liga",
+      "ronda": "Jornada 16",
+      "inicioUTC": "2026-12-28T20:45:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "FC Porto",
+      "vis": "CD Nacional",
+      "cuotas": {
+        "loc": 1.07,
+        "vis": 21.85,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-27T00:58:10.109Z",
+        "masDe25": 1.29,
+        "menosDe25": 3.35,
+        "empate": 9.73
       },
       "clima": null,
       "lesiones": {
