@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-29T00:15:04.773Z",
+  "generado": "2026-12-29T14:15:20.624Z",
   "partidos": [
     {
       "id": "fd-562044",
@@ -12,13 +12,13 @@
       "loc": "Wrexham AFC",
       "vis": "Blackburn Rovers FC",
       "cuotas": {
-        "loc": 1.76,
-        "vis": 4.47,
+        "loc": 1.81,
+        "vis": 4.44,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.380Z",
-        "masDe25": 1.96,
-        "menosDe25": 1.77,
-        "empate": 3.54
+        "actualizado": "2026-12-29T14:15:20.363Z",
+        "masDe25": 2.09,
+        "menosDe25": 1.68,
+        "empate": 3.4
       },
       "clima": null,
       "lesiones": {
@@ -37,13 +37,13 @@
       "loc": "Casa Pia AC",
       "vis": "FC Famalicão",
       "cuotas": {
-        "loc": 2.99,
-        "vis": 2.27,
+        "loc": 2.82,
+        "vis": 2.46,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.381Z",
-        "masDe25": 2.04,
-        "menosDe25": 1.7,
-        "empate": 3.21
+        "actualizado": "2026-12-29T14:15:20.408Z",
+        "masDe25": 2.11,
+        "menosDe25": 1.68,
+        "empate": 3.17
       },
       "clima": null,
       "lesiones": {
@@ -62,13 +62,13 @@
       "loc": "Hull City AFC",
       "vis": "Leeds United FC",
       "cuotas": {
-        "loc": 4.55,
-        "vis": 1.8,
+        "loc": 4.56,
+        "vis": 1.83,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.533Z",
+        "actualizado": "2026-12-29T14:15:20.459Z",
         "masDe25": 2.06,
         "menosDe25": 1.74,
-        "empate": 3.55
+        "empate": 3.52
       },
       "clima": null,
       "lesiones": {
@@ -86,37 +86,6 @@
       "estado": "PROGRAMADO",
       "loc": "Tottenham Hotspur FC",
       "vis": "Brighton & Hove Albion FC",
-      "clima": {
-        "estadio": "Tottenham Hotspur Stadium",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 10,
-        "temp_c": 7
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562048",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 24",
-      "inicioUTC": "2026-12-29T19:45:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Millwall FC",
-      "vis": "Portsmouth FC",
-      "cuotas": {
-        "loc": 2.05,
-        "vis": 3.49,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.536Z",
-        "masDe25": 1.98,
-        "menosDe25": 1.76,
-        "empate": 3.32
-      },
       "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -134,13 +103,13 @@
       "loc": "Watford FC",
       "vis": "Wolverhampton Wanderers FC",
       "cuotas": {
-        "loc": 5.91,
-        "vis": 1.49,
+        "loc": 4.83,
+        "vis": 1.62,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.536Z",
-        "masDe25": 1.65,
+        "actualizado": "2026-12-29T14:15:20.525Z",
+        "masDe25": 1.64,
         "menosDe25": 2.15,
-        "empate": 4.26
+        "empate": 4.03
       },
       "clima": null,
       "lesiones": {
@@ -159,13 +128,13 @@
       "loc": "Middlesbrough FC",
       "vis": "Bolton Wanderers FC",
       "cuotas": {
-        "loc": 1.35,
-        "vis": 7.1,
+        "loc": 1.39,
+        "vis": 6.54,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.535Z",
-        "masDe25": 1.41,
-        "menosDe25": 2.87,
-        "empate": 5.2
+        "actualizado": "2026-12-29T14:15:20.525Z",
+        "masDe25": 1.46,
+        "menosDe25": 2.68,
+        "empate": 4.99
       },
       "clima": null,
       "lesiones": {
@@ -184,13 +153,13 @@
       "loc": "Norwich City FC",
       "vis": "Charlton Athletic FC",
       "cuotas": {
-        "loc": 1.48,
-        "vis": 5.76,
+        "loc": 1.51,
+        "vis": 5.55,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.536Z",
-        "masDe25": 1.54,
-        "menosDe25": 2.34,
-        "empate": 4.41
+        "actualizado": "2026-12-29T14:15:20.525Z",
+        "masDe25": 1.59,
+        "menosDe25": 2.25,
+        "empate": 4.32
       },
       "clima": null,
       "lesiones": {
@@ -209,13 +178,13 @@
       "loc": "Derby County FC",
       "vis": "Sheffield United FC",
       "cuotas": {
-        "loc": 3.2,
-        "vis": 2.17,
+        "loc": 3.26,
+        "vis": 2.18,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.536Z",
-        "masDe25": 1.93,
-        "menosDe25": 1.81,
-        "empate": 3.29
+        "actualizado": "2026-12-29T14:15:20.525Z",
+        "masDe25": 1.98,
+        "menosDe25": 1.77,
+        "empate": 3.25
       },
       "clima": null,
       "lesiones": {
@@ -225,22 +194,22 @@
       }
     },
     {
-      "id": "fd-562039",
+      "id": "fd-562048",
       "dep": "Fútbol",
       "torneo": "Championship",
       "ronda": "Jornada 24",
       "inicioUTC": "2026-12-29T19:45:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Swansea City AFC",
-      "vis": "Queens Park Rangers FC",
+      "loc": "Millwall FC",
+      "vis": "Portsmouth FC",
       "cuotas": {
-        "loc": 2.21,
-        "vis": 2.97,
+        "loc": 1.84,
+        "vis": 4.16,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.535Z",
-        "masDe25": 1.7,
-        "menosDe25": 2.05,
-        "empate": 3.46
+        "actualizado": "2026-12-29T14:15:20.525Z",
+        "masDe25": 2,
+        "menosDe25": 1.74,
+        "empate": 3.44
       },
       "clima": null,
       "lesiones": {
@@ -259,13 +228,13 @@
       "loc": "West Bromwich Albion FC",
       "vis": "Preston North End FC",
       "cuotas": {
-        "loc": 1.36,
-        "vis": 7.89,
+        "loc": 1.39,
+        "vis": 7.21,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.533Z",
-        "masDe25": 1.72,
-        "menosDe25": 2.04,
-        "empate": 4.71
+        "actualizado": "2026-12-29T14:15:20.526Z",
+        "masDe25": 1.68,
+        "menosDe25": 2.09,
+        "empate": 4.62
       },
       "clima": null,
       "lesiones": {
@@ -284,10 +253,10 @@
       "loc": "Bristol City FC",
       "vis": "Stoke City FC",
       "cuotas": {
-        "loc": 3.05,
-        "vis": 2.25,
+        "loc": 3.03,
+        "vis": 2.27,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.533Z",
+        "actualizado": "2026-12-29T14:15:20.526Z",
         "masDe25": 2.03,
         "menosDe25": 1.73,
         "empate": 3.27
@@ -309,13 +278,38 @@
       "loc": "Burnley FC",
       "vis": "Lincoln City FC",
       "cuotas": {
-        "loc": 2.19,
-        "vis": 3.12,
+        "loc": 2.22,
+        "vis": 3.1,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.534Z",
-        "masDe25": 1.84,
-        "menosDe25": 1.9,
-        "empate": 3.35
+        "actualizado": "2026-12-29T14:15:20.526Z",
+        "masDe25": 1.87,
+        "menosDe25": 1.88,
+        "empate": 3.32
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562039",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 24",
+      "inicioUTC": "2026-12-29T19:45:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Swansea City AFC",
+      "vis": "Queens Park Rangers FC",
+      "cuotas": {
+        "loc": 1.96,
+        "vis": 3.46,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-29T14:15:20.527Z",
+        "masDe25": 1.63,
+        "menosDe25": 2.16,
+        "empate": 3.63
       },
       "clima": null,
       "lesiones": {
@@ -334,13 +328,13 @@
       "loc": "Birmingham City FC",
       "vis": "Cardiff City FC",
       "cuotas": {
-        "loc": 1.8,
-        "vis": 3.69,
+        "loc": 1.87,
+        "vis": 3.38,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.537Z",
-        "masDe25": 1.44,
-        "menosDe25": 2.76,
-        "empate": 3.96
+        "actualizado": "2026-12-29T14:15:20.527Z",
+        "masDe25": 1.34,
+        "menosDe25": 3.21,
+        "empate": 4.05
       },
       "clima": null,
       "lesiones": {
@@ -359,13 +353,13 @@
       "loc": "Everton FC",
       "vis": "Manchester City FC",
       "cuotas": {
-        "loc": 4.93,
-        "vis": 1.62,
+        "loc": 5.04,
+        "vis": 1.63,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.537Z",
-        "masDe25": 1.6,
-        "menosDe25": 2.3,
-        "empate": 4.21
+        "actualizado": "2026-12-29T14:15:20.527Z",
+        "masDe25": 1.58,
+        "menosDe25": 2.36,
+        "empate": 4.19
       },
       "clima": null,
       "lesiones": {
@@ -384,13 +378,13 @@
       "loc": "Southampton FC",
       "vis": "West Ham United FC",
       "cuotas": {
-        "loc": 2.56,
-        "vis": 2.41,
+        "loc": 2.5,
+        "vis": 2.54,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-28T02:31:58.537Z",
-        "masDe25": 1.54,
-        "menosDe25": 2.32,
-        "empate": 3.63
+        "actualizado": "2026-12-29T14:15:20.527Z",
+        "masDe25": 1.57,
+        "menosDe25": 2.24,
+        "empate": 3.56
       },
       "clima": null,
       "lesiones": {
@@ -441,31 +435,6 @@
       }
     },
     {
-      "id": "fd-560713",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 18",
-      "inicioUTC": "2026-12-30T19:30:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Coventry City FC",
-      "vis": "Brentford FC",
-      "cuotas": {
-        "loc": 4.18,
-        "vis": 1.76,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-29T00:15:04.676Z",
-        "masDe25": 1.58,
-        "menosDe25": 2.33,
-        "empate": 4.04
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
       "id": "fd-560715",
       "dep": "Fútbol",
       "torneo": "Premier League",
@@ -483,13 +452,7 @@
         "menosDe25": 1.98,
         "empate": 3.5
       },
-      "clima": {
-        "estadio": "St James' Park",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 34,
-        "temp_c": 8
-      },
+      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -539,13 +502,32 @@
         "menosDe25": 2.23,
         "empate": 4.37
       },
-      "clima": {
-        "estadio": "Old Trafford",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 16,
-        "temp_c": 8
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-560713",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 18",
+      "inicioUTC": "2026-12-30T19:30:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Coventry City FC",
+      "vis": "Brentford FC",
+      "cuotas": {
+        "loc": 4.18,
+        "vis": 1.76,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-29T00:15:04.676Z",
+        "masDe25": 1.58,
+        "menosDe25": 2.33,
+        "empate": 4.04
       },
+      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -595,13 +577,7 @@
         "menosDe25": 2.78,
         "empate": 3.85
       },
-      "clima": {
-        "estadio": "Villa Park",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 16,
-        "temp_c": 7
-      },
+      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
