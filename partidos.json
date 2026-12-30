@@ -1,7 +1,88 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2026-12-30T02:00:27.591Z",
+  "generado": "2026-12-30T13:26:03.210Z",
   "partidos": [
+    {
+      "id": "fd-560721",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 18",
+      "inicioUTC": "2026-12-30T19:30:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Crystal Palace FC",
+      "vis": "AFC Bournemouth",
+      "cuotas": {
+        "loc": 3.66,
+        "vis": 1.96,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-30T02:00:27.481Z",
+        "masDe25": 1.65,
+        "menosDe25": 2.18,
+        "empate": 3.73
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-560717",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 18",
+      "inicioUTC": "2026-12-30T19:30:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Manchester United FC",
+      "vis": "Sunderland AFC",
+      "cuotas": {
+        "loc": 1.57,
+        "vis": 5.4,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-30T02:00:27.472Z",
+        "masDe25": 1.64,
+        "menosDe25": 2.23,
+        "empate": 4.35
+      },
+      "clima": {
+        "estadio": "Old Trafford",
+        "techo": false,
+        "lluvia_mm": 0.28,
+        "viento_kmh": 18,
+        "temp_c": 7
+      },
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-560712",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 18",
+      "inicioUTC": "2026-12-30T19:30:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Fulham FC",
+      "vis": "Arsenal FC",
+      "cuotas": {
+        "loc": 6.67,
+        "vis": 1.49,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2026-12-30T02:00:27.480Z",
+        "masDe25": 1.8,
+        "menosDe25": 2.01,
+        "empate": 4.4
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
     {
       "id": "fd-560713",
       "dep": "Fútbol",
@@ -48,9 +129,9 @@
       "clima": {
         "estadio": "St James' Park",
         "techo": false,
-        "lluvia_mm": 0.03,
-        "viento_kmh": 14,
-        "temp_c": 6
+        "lluvia_mm": 0.08,
+        "viento_kmh": 18,
+        "temp_c": 5
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -59,80 +140,30 @@
       }
     },
     {
-      "id": "fd-560717",
+      "id": "fd-560714",
       "dep": "Fútbol",
       "torneo": "Premier League",
       "ronda": "Jornada 18",
-      "inicioUTC": "2026-12-30T19:30:00Z",
+      "inicioUTC": "2026-12-30T20:15:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Manchester United FC",
-      "vis": "Sunderland AFC",
+      "loc": "Aston Villa FC",
+      "vis": "Liverpool FC",
       "cuotas": {
-        "loc": 1.57,
-        "vis": 5.4,
+        "loc": 2.51,
+        "vis": 2.53,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-30T02:00:27.472Z",
-        "masDe25": 1.64,
-        "menosDe25": 2.23,
-        "empate": 4.35
+        "actualizado": "2026-12-30T02:00:27.584Z",
+        "masDe25": 1.43,
+        "menosDe25": 2.85,
+        "empate": 3.86
       },
       "clima": {
-        "estadio": "Old Trafford",
+        "estadio": "Villa Park",
         "techo": false,
-        "lluvia_mm": 0.08,
+        "lluvia_mm": 0,
         "viento_kmh": 16,
-        "temp_c": 7
+        "temp_c": 8
       },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560712",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 18",
-      "inicioUTC": "2026-12-30T19:30:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Fulham FC",
-      "vis": "Arsenal FC",
-      "cuotas": {
-        "loc": 6.67,
-        "vis": 1.49,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-30T02:00:27.480Z",
-        "masDe25": 1.8,
-        "menosDe25": 2.01,
-        "empate": 4.4
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560721",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 18",
-      "inicioUTC": "2026-12-30T19:30:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Crystal Palace FC",
-      "vis": "AFC Bournemouth",
-      "cuotas": {
-        "loc": 3.66,
-        "vis": 1.96,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-30T02:00:27.481Z",
-        "masDe25": 1.65,
-        "menosDe25": 2.18,
-        "empate": 3.73
-      },
-      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -183,37 +214,6 @@
         "empate": 4.24
       },
       "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560714",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 18",
-      "inicioUTC": "2026-12-30T20:15:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Aston Villa FC",
-      "vis": "Liverpool FC",
-      "cuotas": {
-        "loc": 2.51,
-        "vis": 2.53,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2026-12-30T02:00:27.584Z",
-        "masDe25": 1.43,
-        "menosDe25": 2.85,
-        "empate": 3.86
-      },
-      "clima": {
-        "estadio": "Villa Park",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 17,
-        "temp_c": 8
-      },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
