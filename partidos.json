@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2027-01-01T14:12:27.132Z",
+  "generado": "2027-01-01T21:24:32.542Z",
   "partidos": [
     {
       "id": "fd-562059",
@@ -28,31 +28,6 @@
       },
       "marcador": {
         "txt": "2-0"
-      }
-    },
-    {
-      "id": "fd-562054",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 25",
-      "inicioUTC": "2027-01-01T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Birmingham City FC",
-      "vis": "Portsmouth FC",
-      "cuotas": {
-        "loc": 1.74,
-        "vis": 4.58,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.109Z",
-        "masDe25": 1.96,
-        "menosDe25": 1.79,
-        "empate": 3.58
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
       }
     },
     {
@@ -147,6 +122,31 @@
         "masDe25": 1.91,
         "menosDe25": 1.83,
         "empate": 3.47
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562054",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 25",
+      "inicioUTC": "2027-01-01T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Birmingham City FC",
+      "vis": "Portsmouth FC",
+      "cuotas": {
+        "loc": 1.74,
+        "vis": 4.58,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.109Z",
+        "masDe25": 1.96,
+        "menosDe25": 1.79,
+        "empate": 3.58
       },
       "clima": null,
       "lesiones": {
@@ -367,9 +367,9 @@
       "clima": {
         "estadio": "Falmer Stadium",
         "techo": false,
-        "lluvia_mm": 0.03,
-        "viento_kmh": 29,
-        "temp_c": 3
+        "lluvia_mm": 0,
+        "viento_kmh": 18,
+        "temp_c": 2
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -394,31 +394,6 @@
         "masDe25": 1.7,
         "menosDe25": 2.13,
         "empate": 4
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-558474",
-      "dep": "Fútbol",
-      "torneo": "Serie A",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2027-01-02T14:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Torino FC",
-      "vis": "Venezia FC",
-      "cuotas": {
-        "loc": 2.28,
-        "vis": 3.24,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.443Z",
-        "masDe25": 1.99,
-        "menosDe25": 1.8,
-        "empate": 3.25
       },
       "clima": null,
       "lesiones": {
@@ -453,6 +428,31 @@
       }
     },
     {
+      "id": "fd-558474",
+      "dep": "Fútbol",
+      "torneo": "Serie A",
+      "ronda": "Jornada 17",
+      "inicioUTC": "2027-01-02T14:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Torino FC",
+      "vis": "Venezia FC",
+      "cuotas": {
+        "loc": 2.28,
+        "vis": 3.24,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.443Z",
+        "masDe25": 1.99,
+        "menosDe25": 1.8,
+        "empate": 3.25
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
       "id": "fd-560725",
       "dep": "Fútbol",
       "torneo": "Premier League",
@@ -473,9 +473,9 @@
       "clima": {
         "estadio": "Emirates Stadium",
         "techo": false,
-        "lluvia_mm": 0.1,
-        "viento_kmh": 25,
-        "temp_c": 3
+        "lluvia_mm": 0,
+        "viento_kmh": 14,
+        "temp_c": 2
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -505,8 +505,8 @@
         "estadio": "Anfield",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 12,
-        "temp_c": 4
+        "viento_kmh": 17,
+        "temp_c": 5
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -661,8 +661,8 @@
         "estadio": "Stadio Olimpico",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 6,
-        "temp_c": 15
+        "viento_kmh": 7,
+        "temp_c": 11
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -691,8 +691,8 @@
       "clima": {
         "estadio": "Reale Arena",
         "techo": false,
-        "lluvia_mm": 0.1,
-        "viento_kmh": 20,
+        "lluvia_mm": 0.2,
+        "viento_kmh": 13,
         "temp_c": 12
       },
       "lesiones": {
@@ -827,22 +827,6 @@
       }
     },
     {
-      "id": "fd-559588",
-      "dep": "Fútbol",
-      "torneo": "Ligue 1",
-      "ronda": "Jornada 15",
-      "inicioUTC": "2027-01-02T20:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "ES Troyes AC",
-      "vis": "Stade Rennais FC 1901",
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
       "id": "fd-559590",
       "dep": "Fútbol",
       "torneo": "Ligue 1",
@@ -864,9 +848,25 @@
         "estadio": "Stade Louis II",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 35,
-        "temp_c": 13
+        "viento_kmh": 21,
+        "temp_c": 11
       },
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-559588",
+      "dep": "Fútbol",
+      "torneo": "Ligue 1",
+      "ronda": "Jornada 15",
+      "inicioUTC": "2027-01-02T20:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "ES Troyes AC",
+      "vis": "Stade Rennais FC 1901",
+      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
