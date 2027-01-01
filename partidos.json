@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2027-01-01T01:45:03.678Z",
+  "generado": "2027-01-01T14:12:27.132Z",
   "partidos": [
     {
       "id": "fd-562059",
@@ -8,7 +8,7 @@
       "torneo": "Championship",
       "ronda": "Jornada 25",
       "inicioUTC": "2027-01-01T12:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Millwall FC",
       "vis": "Wolverhampton Wanderers FC",
       "cuotas": {
@@ -19,6 +19,159 @@
         "masDe25": 1.8,
         "menosDe25": 1.95,
         "empate": 3.47
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      },
+      "marcador": {
+        "txt": "2-0"
+      }
+    },
+    {
+      "id": "fd-562054",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 25",
+      "inicioUTC": "2027-01-01T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Birmingham City FC",
+      "vis": "Portsmouth FC",
+      "cuotas": {
+        "loc": 1.74,
+        "vis": 4.58,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.109Z",
+        "masDe25": 1.96,
+        "menosDe25": 1.79,
+        "empate": 3.58
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562050",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 25",
+      "inicioUTC": "2027-01-01T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Southampton FC",
+      "vis": "Cardiff City FC",
+      "cuotas": {
+        "loc": 1.93,
+        "vis": 3.21,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.109Z",
+        "masDe25": 1.31,
+        "menosDe25": 3.37,
+        "empate": 4
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562060",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 25",
+      "inicioUTC": "2027-01-01T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Bristol City FC",
+      "vis": "West Ham United FC",
+      "cuotas": {
+        "loc": 4.95,
+        "vis": 1.63,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.109Z",
+        "masDe25": 1.8,
+        "menosDe25": 1.95,
+        "empate": 3.87
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562056",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 25",
+      "inicioUTC": "2027-01-01T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Norwich City FC",
+      "vis": "Lincoln City FC",
+      "cuotas": {
+        "loc": 1.61,
+        "vis": 4.86,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.108Z",
+        "masDe25": 1.69,
+        "menosDe25": 2.09,
+        "empate": 4.04
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562058",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 25",
+      "inicioUTC": "2027-01-01T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Wrexham AFC",
+      "vis": "Bolton Wanderers FC",
+      "cuotas": {
+        "loc": 1.9,
+        "vis": 3.83,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.109Z",
+        "masDe25": 1.91,
+        "menosDe25": 1.83,
+        "empate": 3.47
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-562055",
+      "dep": "Fútbol",
+      "torneo": "Championship",
+      "ronda": "Jornada 25",
+      "inicioUTC": "2027-01-01T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "West Bromwich Albion FC",
+      "vis": "Stoke City FC",
+      "cuotas": {
+        "loc": 2.18,
+        "vis": 3.22,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.108Z",
+        "masDe25": 2.05,
+        "menosDe25": 1.71,
+        "empate": 3.26
       },
       "clima": null,
       "lesiones": {
@@ -128,156 +281,6 @@
       }
     },
     {
-      "id": "fd-562055",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 25",
-      "inicioUTC": "2027-01-01T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "West Bromwich Albion FC",
-      "vis": "Stoke City FC",
-      "cuotas": {
-        "loc": 2.18,
-        "vis": 3.22,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.108Z",
-        "masDe25": 2.05,
-        "menosDe25": 1.71,
-        "empate": 3.26
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562056",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 25",
-      "inicioUTC": "2027-01-01T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Norwich City FC",
-      "vis": "Lincoln City FC",
-      "cuotas": {
-        "loc": 1.61,
-        "vis": 4.86,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.108Z",
-        "masDe25": 1.69,
-        "menosDe25": 2.09,
-        "empate": 4.04
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562058",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 25",
-      "inicioUTC": "2027-01-01T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Wrexham AFC",
-      "vis": "Bolton Wanderers FC",
-      "cuotas": {
-        "loc": 1.9,
-        "vis": 3.83,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.109Z",
-        "masDe25": 1.91,
-        "menosDe25": 1.83,
-        "empate": 3.47
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562054",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 25",
-      "inicioUTC": "2027-01-01T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Birmingham City FC",
-      "vis": "Portsmouth FC",
-      "cuotas": {
-        "loc": 1.74,
-        "vis": 4.58,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.109Z",
-        "masDe25": 1.96,
-        "menosDe25": 1.79,
-        "empate": 3.58
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562050",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 25",
-      "inicioUTC": "2027-01-01T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Southampton FC",
-      "vis": "Cardiff City FC",
-      "cuotas": {
-        "loc": 1.93,
-        "vis": 3.21,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.109Z",
-        "masDe25": 1.31,
-        "menosDe25": 3.37,
-        "empate": 4
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-562060",
-      "dep": "Fútbol",
-      "torneo": "Championship",
-      "ronda": "Jornada 25",
-      "inicioUTC": "2027-01-01T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Bristol City FC",
-      "vis": "West Ham United FC",
-      "cuotas": {
-        "loc": 4.95,
-        "vis": 1.63,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.109Z",
-        "masDe25": 1.8,
-        "menosDe25": 1.95,
-        "empate": 3.87
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
       "id": "fd-562052",
       "dep": "Fútbol",
       "torneo": "Championship",
@@ -364,9 +367,9 @@
       "clima": {
         "estadio": "Falmer Stadium",
         "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 13,
-        "temp_c": 4
+        "lluvia_mm": 0.03,
+        "viento_kmh": 29,
+        "temp_c": 3
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -391,31 +394,6 @@
         "masDe25": 1.7,
         "menosDe25": 2.13,
         "empate": 4
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-558478",
-      "dep": "Fútbol",
-      "torneo": "Serie A",
-      "ronda": "Jornada 17",
-      "inicioUTC": "2027-01-02T14:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "ACF Fiorentina",
-      "vis": "SS Lazio",
-      "cuotas": {
-        "loc": 3.54,
-        "vis": 1.95,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.443Z",
-        "masDe25": 1.58,
-        "menosDe25": 2.32,
-        "empate": 3.83
       },
       "clima": null,
       "lesiones": {
@@ -450,22 +428,22 @@
       }
     },
     {
-      "id": "fd-560726",
+      "id": "fd-558478",
       "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 19",
-      "inicioUTC": "2027-01-02T15:00:00Z",
+      "torneo": "Serie A",
+      "ronda": "Jornada 17",
+      "inicioUTC": "2027-01-02T14:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Sunderland AFC",
-      "vis": "Hull City AFC",
+      "loc": "ACF Fiorentina",
+      "vis": "SS Lazio",
       "cuotas": {
-        "loc": 2.01,
-        "vis": 3.95,
+        "loc": 3.54,
+        "vis": 1.95,
         "casa": "Media de mercado (The Odds API)",
         "actualizado": "2027-01-01T01:45:03.443Z",
-        "masDe25": 2.21,
-        "menosDe25": 1.65,
-        "empate": 3.34
+        "masDe25": 1.58,
+        "menosDe25": 2.32,
+        "empate": 3.83
       },
       "clima": null,
       "lesiones": {
@@ -475,24 +453,30 @@
       }
     },
     {
-      "id": "fd-560729",
+      "id": "fd-560725",
       "dep": "Fútbol",
       "torneo": "Premier League",
       "ronda": "Jornada 19",
       "inicioUTC": "2027-01-02T15:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Nottingham Forest FC",
-      "vis": "Fulham FC",
+      "loc": "Arsenal FC",
+      "vis": "Ipswich Town FC",
       "cuotas": {
-        "loc": 1.88,
-        "vis": 4.16,
+        "loc": 1.16,
+        "vis": 15.79,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.443Z",
-        "masDe25": 1.98,
-        "menosDe25": 1.81,
-        "empate": 3.54
+        "actualizado": "2027-01-01T01:45:03.464Z",
+        "masDe25": 1.41,
+        "menosDe25": 2.91,
+        "empate": 8.02
       },
-      "clima": null,
+      "clima": {
+        "estadio": "Emirates Stadium",
+        "techo": false,
+        "lluvia_mm": 0.1,
+        "viento_kmh": 25,
+        "temp_c": 3
+      },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -556,30 +540,49 @@
       }
     },
     {
-      "id": "fd-560725",
+      "id": "fd-560726",
       "dep": "Fútbol",
       "torneo": "Premier League",
       "ronda": "Jornada 19",
       "inicioUTC": "2027-01-02T15:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Arsenal FC",
-      "vis": "Ipswich Town FC",
+      "loc": "Sunderland AFC",
+      "vis": "Hull City AFC",
       "cuotas": {
-        "loc": 1.16,
-        "vis": 15.79,
+        "loc": 2.01,
+        "vis": 3.95,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.464Z",
-        "masDe25": 1.41,
-        "menosDe25": 2.91,
-        "empate": 8.02
+        "actualizado": "2027-01-01T01:45:03.443Z",
+        "masDe25": 2.21,
+        "menosDe25": 1.65,
+        "empate": 3.34
       },
-      "clima": {
-        "estadio": "Emirates Stadium",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 13,
-        "temp_c": 4
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-560729",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 19",
+      "inicioUTC": "2027-01-02T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Nottingham Forest FC",
+      "vis": "Fulham FC",
+      "cuotas": {
+        "loc": 1.88,
+        "vis": 4.16,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.443Z",
+        "masDe25": 1.98,
+        "menosDe25": 1.81,
+        "empate": 3.54
       },
+      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -658,8 +661,39 @@
         "estadio": "Stadio Olimpico",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 1,
-        "temp_c": 11
+        "viento_kmh": 6,
+        "temp_c": 15
+      },
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-564799",
+      "dep": "Fútbol",
+      "torneo": "Primera Division",
+      "ronda": "Jornada 18",
+      "inicioUTC": "2027-01-02T17:30:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Real Sociedad de Fútbol",
+      "vis": "CA Osasuna",
+      "cuotas": {
+        "loc": 1.63,
+        "vis": 4.98,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.579Z",
+        "masDe25": 1.61,
+        "menosDe25": 2.27,
+        "empate": 4.2
+      },
+      "clima": {
+        "estadio": "Reale Arena",
+        "techo": false,
+        "lluvia_mm": 0.1,
+        "viento_kmh": 20,
+        "temp_c": 12
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -693,37 +727,6 @@
       }
     },
     {
-      "id": "fd-564799",
-      "dep": "Fútbol",
-      "torneo": "Primera Division",
-      "ronda": "Jornada 18",
-      "inicioUTC": "2027-01-02T17:30:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Real Sociedad de Fútbol",
-      "vis": "CA Osasuna",
-      "cuotas": {
-        "loc": 1.63,
-        "vis": 4.98,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.579Z",
-        "masDe25": 1.61,
-        "menosDe25": 2.27,
-        "empate": 4.2
-      },
-      "clima": {
-        "estadio": "Reale Arena",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 11,
-        "temp_c": 9
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
       "id": "fd-558475",
       "dep": "Fútbol",
       "torneo": "Serie A",
@@ -749,45 +752,23 @@
       }
     },
     {
-      "id": "fd-559590",
+      "id": "fd-559589",
       "dep": "Fútbol",
       "torneo": "Ligue 1",
       "ronda": "Jornada 15",
       "inicioUTC": "2027-01-02T20:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "AS Monaco FC",
-      "vis": "OGC Nice",
+      "loc": "Toulouse FC",
+      "vis": "Angers SCO",
       "cuotas": {
-        "loc": 1.93,
-        "vis": 3.7,
+        "loc": 1.48,
+        "vis": 6.14,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.600Z",
-        "masDe25": 1.64,
-        "menosDe25": 2.2,
-        "empate": 3.7
+        "actualizado": "2027-01-01T01:45:03.620Z",
+        "masDe25": 1.59,
+        "menosDe25": 2.3,
+        "empate": 4.54
       },
-      "clima": {
-        "estadio": "Stade Louis II",
-        "techo": false,
-        "lluvia_mm": 0,
-        "viento_kmh": 19,
-        "temp_c": 10
-      },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-559588",
-      "dep": "Fútbol",
-      "torneo": "Ligue 1",
-      "ronda": "Jornada 15",
-      "inicioUTC": "2027-01-02T20:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "ES Troyes AC",
-      "vis": "Stade Rennais FC 1901",
       "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -846,24 +827,46 @@
       }
     },
     {
-      "id": "fd-559589",
+      "id": "fd-559588",
       "dep": "Fútbol",
       "torneo": "Ligue 1",
       "ronda": "Jornada 15",
       "inicioUTC": "2027-01-02T20:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Toulouse FC",
-      "vis": "Angers SCO",
-      "cuotas": {
-        "loc": 1.48,
-        "vis": 6.14,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-01T01:45:03.620Z",
-        "masDe25": 1.59,
-        "menosDe25": 2.3,
-        "empate": 4.54
-      },
+      "loc": "ES Troyes AC",
+      "vis": "Stade Rennais FC 1901",
       "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-559590",
+      "dep": "Fútbol",
+      "torneo": "Ligue 1",
+      "ronda": "Jornada 15",
+      "inicioUTC": "2027-01-02T20:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "AS Monaco FC",
+      "vis": "OGC Nice",
+      "cuotas": {
+        "loc": 1.93,
+        "vis": 3.7,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-01T01:45:03.600Z",
+        "masDe25": 1.64,
+        "menosDe25": 2.2,
+        "empate": 3.7
+      },
+      "clima": {
+        "estadio": "Stade Louis II",
+        "techo": false,
+        "lluvia_mm": 0,
+        "viento_kmh": 35,
+        "temp_c": 13
+      },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
