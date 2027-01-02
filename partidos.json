@@ -1,6 +1,6 @@
 {
   "_esquema": "Generado automáticamente por scripts/generar-partidos.js (fase 2, vía GitHub Actions). Campos documentados en LEEME-bote.md.",
-  "generado": "2027-01-02T02:05:19.361Z",
+  "generado": "2027-01-02T12:49:04.113Z",
   "partidos": [
     {
       "id": "fd-558473",
@@ -8,7 +8,7 @@
       "torneo": "Serie A",
       "ronda": "Jornada 17",
       "inicioUTC": "2027-01-02T11:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Cagliari Calcio",
       "vis": "Genoa CFC",
       "cuotas": {
@@ -25,6 +25,9 @@
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "2-1"
       }
     },
     {
@@ -33,7 +36,7 @@
       "torneo": "Premier League",
       "ronda": "Jornada 19",
       "inicioUTC": "2027-01-02T12:30:00Z",
-      "estado": "PROGRAMADO",
+      "estado": "EN_JUEGO",
       "loc": "Brighton & Hove Albion FC",
       "vis": "Manchester United FC",
       "clima": {
@@ -41,12 +44,15 @@
         "techo": false,
         "lluvia_mm": 0,
         "viento_kmh": 16,
-        "temp_c": 1
+        "temp_c": 3
       },
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
         "vis": []
+      },
+      "marcador": {
+        "txt": "1-0"
       }
     },
     {
@@ -125,6 +131,56 @@
       }
     },
     {
+      "id": "fd-560723",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 19",
+      "inicioUTC": "2027-01-02T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Brentford FC",
+      "vis": "Crystal Palace FC",
+      "cuotas": {
+        "loc": 1.56,
+        "vis": 5.49,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-02T02:05:19.089Z",
+        "masDe25": 1.58,
+        "menosDe25": 2.36,
+        "empate": 4.31
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-560726",
+      "dep": "Fútbol",
+      "torneo": "Premier League",
+      "ronda": "Jornada 19",
+      "inicioUTC": "2027-01-02T15:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Sunderland AFC",
+      "vis": "Hull City AFC",
+      "cuotas": {
+        "loc": 2.01,
+        "vis": 4.14,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-02T02:05:19.089Z",
+        "masDe25": 2.36,
+        "menosDe25": 1.56,
+        "empate": 3.23
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
       "id": "fd-560727",
       "dep": "Fútbol",
       "torneo": "Premier League",
@@ -146,7 +202,7 @@
         "estadio": "Anfield",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 5,
+        "viento_kmh": 8,
         "temp_c": 3
       },
       "lesiones": {
@@ -202,59 +258,9 @@
         "estadio": "Emirates Stadium",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 13,
-        "temp_c": 2
+        "viento_kmh": 12,
+        "temp_c": 4
       },
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560723",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 19",
-      "inicioUTC": "2027-01-02T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Brentford FC",
-      "vis": "Crystal Palace FC",
-      "cuotas": {
-        "loc": 1.56,
-        "vis": 5.49,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-02T02:05:19.089Z",
-        "masDe25": 1.58,
-        "menosDe25": 2.36,
-        "empate": 4.31
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-560726",
-      "dep": "Fútbol",
-      "torneo": "Premier League",
-      "ronda": "Jornada 19",
-      "inicioUTC": "2027-01-02T15:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Sunderland AFC",
-      "vis": "Hull City AFC",
-      "cuotas": {
-        "loc": 2.01,
-        "vis": 4.14,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-02T02:05:19.089Z",
-        "masDe25": 2.36,
-        "menosDe25": 1.56,
-        "empate": 3.23
-      },
-      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -332,9 +338,9 @@
       "clima": {
         "estadio": "Stadio Olimpico",
         "techo": false,
-        "lluvia_mm": 0.05,
-        "viento_kmh": 9,
-        "temp_c": 12
+        "lluvia_mm": 1,
+        "viento_kmh": 18,
+        "temp_c": 13
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -363,9 +369,9 @@
       "clima": {
         "estadio": "Reale Arena",
         "techo": false,
-        "lluvia_mm": 0.1,
-        "viento_kmh": 20,
-        "temp_c": 13
+        "lluvia_mm": 0.6,
+        "viento_kmh": 22,
+        "temp_c": 12
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -415,31 +421,6 @@
         "masDe25": 1.76,
         "menosDe25": 2.02,
         "empate": 3.74
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-559589",
-      "dep": "Fútbol",
-      "torneo": "Ligue 1",
-      "ronda": "Jornada 15",
-      "inicioUTC": "2027-01-02T20:00:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Toulouse FC",
-      "vis": "Angers SCO",
-      "cuotas": {
-        "loc": 1.48,
-        "vis": 6.23,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-02T02:05:19.186Z",
-        "masDe25": 1.6,
-        "menosDe25": 2.25,
-        "empate": 4.49
       },
       "clima": null,
       "lesiones": {
@@ -536,9 +517,34 @@
         "estadio": "Stade Louis II",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 25,
-        "temp_c": 13
+        "viento_kmh": 29,
+        "temp_c": 14
       },
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-559589",
+      "dep": "Fútbol",
+      "torneo": "Ligue 1",
+      "ronda": "Jornada 15",
+      "inicioUTC": "2027-01-02T20:00:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Toulouse FC",
+      "vis": "Angers SCO",
+      "cuotas": {
+        "loc": 1.48,
+        "vis": 6.23,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-02T02:05:19.186Z",
+        "masDe25": 1.6,
+        "menosDe25": 2.25,
+        "empate": 4.49
+      },
+      "clima": null,
       "lesiones": {
         "cobertura": "sin confirmar",
         "loc": [],
@@ -574,8 +580,8 @@
         "estadio": "San Siro",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 4,
-        "temp_c": 3
+        "viento_kmh": 2,
+        "temp_c": 6
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -605,8 +611,8 @@
         "estadio": "Estadio de la Cerámica",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 17,
-        "temp_c": 15
+        "viento_kmh": 24,
+        "temp_c": 22
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -615,22 +621,22 @@
       }
     },
     {
-      "id": "fd-558469",
+      "id": "fd-559586",
       "dep": "Fútbol",
-      "torneo": "Serie A",
-      "ronda": "Jornada 17",
+      "torneo": "Ligue 1",
+      "ronda": "Jornada 15",
       "inicioUTC": "2027-01-03T14:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Udinese Calcio",
-      "vis": "Atalanta BC",
+      "loc": "Le Mans FC",
+      "vis": "Olympique Lyonnais",
       "cuotas": {
-        "loc": 3.39,
-        "vis": 2.06,
+        "loc": 3.85,
+        "vis": 1.95,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-02T02:05:19.291Z",
-        "masDe25": 1.61,
-        "menosDe25": 2.24,
-        "empate": 3.64
+        "actualizado": "2027-01-02T02:05:19.309Z",
+        "masDe25": 1.89,
+        "menosDe25": 1.88,
+        "empate": 3.51
       },
       "clima": null,
       "lesiones": {
@@ -661,8 +667,8 @@
         "estadio": "Stamford Bridge",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 9,
-        "temp_c": 2
+        "viento_kmh": 11,
+        "temp_c": 4
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -696,22 +702,22 @@
       }
     },
     {
-      "id": "fd-559586",
+      "id": "fd-558469",
       "dep": "Fútbol",
-      "torneo": "Ligue 1",
-      "ronda": "Jornada 15",
+      "torneo": "Serie A",
+      "ronda": "Jornada 17",
       "inicioUTC": "2027-01-03T14:00:00Z",
       "estado": "PROGRAMADO",
-      "loc": "Le Mans FC",
-      "vis": "Olympique Lyonnais",
+      "loc": "Udinese Calcio",
+      "vis": "Atalanta BC",
       "cuotas": {
-        "loc": 3.85,
-        "vis": 1.95,
+        "loc": 3.39,
+        "vis": 2.06,
         "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-02T02:05:19.309Z",
-        "masDe25": 1.89,
-        "menosDe25": 1.88,
-        "empate": 3.51
+        "actualizado": "2027-01-02T02:05:19.291Z",
+        "masDe25": 1.61,
+        "menosDe25": 2.24,
+        "empate": 3.64
       },
       "clima": null,
       "lesiones": {
@@ -742,8 +748,8 @@
         "estadio": "Santiago Bernabéu",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 13,
-        "temp_c": 6
+        "viento_kmh": 23,
+        "temp_c": 11
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -768,31 +774,6 @@
         "masDe25": 2,
         "menosDe25": 1.73,
         "empate": 3.15
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
-      "id": "fd-559593",
-      "dep": "Fútbol",
-      "torneo": "Ligue 1",
-      "ronda": "Jornada 15",
-      "inicioUTC": "2027-01-03T16:15:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Lille OSC",
-      "vis": "RC Strasbourg Alsace",
-      "cuotas": {
-        "loc": 1.88,
-        "vis": 4.06,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-02T02:05:19.327Z",
-        "masDe25": 1.85,
-        "menosDe25": 1.92,
-        "empate": 3.58
       },
       "clima": null,
       "lesiones": {
@@ -827,6 +808,31 @@
       }
     },
     {
+      "id": "fd-559593",
+      "dep": "Fútbol",
+      "torneo": "Ligue 1",
+      "ronda": "Jornada 15",
+      "inicioUTC": "2027-01-03T16:15:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Lille OSC",
+      "vis": "RC Strasbourg Alsace",
+      "cuotas": {
+        "loc": 1.88,
+        "vis": 4.06,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-02T02:05:19.327Z",
+        "masDe25": 1.85,
+        "menosDe25": 1.92,
+        "empate": 3.58
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
       "id": "fd-560731",
       "dep": "Fútbol",
       "torneo": "Premier League",
@@ -848,8 +854,8 @@
         "estadio": "Etihad Stadium",
         "techo": false,
         "lluvia_mm": 0,
-        "viento_kmh": 2,
-        "temp_c": 1
+        "viento_kmh": 3,
+        "temp_c": 0
       },
       "lesiones": {
         "cobertura": "sin confirmar",
@@ -883,31 +889,6 @@
       }
     },
     {
-      "id": "fd-564801",
-      "dep": "Fútbol",
-      "torneo": "Primera Division",
-      "ronda": "Jornada 18",
-      "inicioUTC": "2027-01-03T17:30:00Z",
-      "estado": "PROGRAMADO",
-      "loc": "Real Racing Club de Santander",
-      "vis": "Athletic Club",
-      "cuotas": {
-        "loc": 4.27,
-        "vis": 1.7,
-        "casa": "Media de mercado (The Odds API)",
-        "actualizado": "2027-01-02T02:05:19.343Z",
-        "masDe25": 1.41,
-        "menosDe25": 2.88,
-        "empate": 4.33
-      },
-      "clima": null,
-      "lesiones": {
-        "cobertura": "sin confirmar",
-        "loc": [],
-        "vis": []
-      }
-    },
-    {
       "id": "fd-564802",
       "dep": "Fútbol",
       "torneo": "Primera Division",
@@ -924,6 +905,31 @@
         "masDe25": 1.74,
         "menosDe25": 2.07,
         "empate": 3.52
+      },
+      "clima": null,
+      "lesiones": {
+        "cobertura": "sin confirmar",
+        "loc": [],
+        "vis": []
+      }
+    },
+    {
+      "id": "fd-564801",
+      "dep": "Fútbol",
+      "torneo": "Primera Division",
+      "ronda": "Jornada 18",
+      "inicioUTC": "2027-01-03T17:30:00Z",
+      "estado": "PROGRAMADO",
+      "loc": "Real Racing Club de Santander",
+      "vis": "Athletic Club",
+      "cuotas": {
+        "loc": 4.27,
+        "vis": 1.7,
+        "casa": "Media de mercado (The Odds API)",
+        "actualizado": "2027-01-02T02:05:19.343Z",
+        "masDe25": 1.41,
+        "menosDe25": 2.88,
+        "empate": 4.33
       },
       "clima": null,
       "lesiones": {
@@ -1004,7 +1010,7 @@
         "estadio": "Balaídos",
         "techo": false,
         "lluvia_mm": 0.08,
-        "viento_kmh": 25,
+        "viento_kmh": 13,
         "temp_c": 14
       },
       "lesiones": {
